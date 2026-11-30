@@ -1,0 +1,95 @@
+{
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published": "2026-11-29T21:54:57+00:00",
+      "rss_summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "summary": {
+        "title_ja": "スマートコンタクトレンズと包帯、体に密着するテクノロジーの最前線",
+        "overview": "ドバイ拠点のXpanceoとフランス発のGrapheal社が、スマートコンタクトレンズとグラフェン製スマート包帯という、人体に直接接する次世代ウェアラブル技術を開発している。",
+        "background": "スマートウォッチやスマートリングによる健康モニタリングが普及する中、両社は体の表面そのものをインターフェース化する技術を追求しており、ドバイ・フューチャー・ウィークのパネルディスカッションでその構想を語った。",
+        "points": [
+          "Xpanceoは2027年初頭に画像表示・無線給電・通信・健康モニタリング機能を統合した試作品を発表予定で、28種以上の試作機を既に実証。2025年に2.5億ドル調達し評価額13.5億ドルのユニコーンとなった",
+          "Grapheal社はNFC駆動のグラフェン製スマート包帯を開発し、糖尿病性潰瘍や術後創傷のpH・温度・感染兆候を開封せず遠隔モニタリング可能にする技術で、湾岸地域での生産拠点設立も検討中",
+          "Xpanceoは涙液中のグルコースなどバイオマーカーの非侵襲的連続モニタリングも目指し、2028年にB2B実証実験、2029〜2030年にFDA・FCC規制申請を計画"
+        ],
+        "importance": "既存のコンタクトレンズ利用者140万人超を潜在市場としつつ、決済認証やスポーツ計測など多様な応用が見込まれる一方、電子機器を人体に密着させることへの受容性は未知数であり、医療・消費者双方での実用化が今後の焦点となる。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published": "2026-11-29T21:29:31+00:00",
+      "rss_summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "summary": {
+        "title_ja": "密かにデート会話をAIで録音・分析していた男性、Hingeから追放",
+        "overview": "ニューヨーク・タイムズの記事によると、ある米ヘッジファンドマネージャーの男性がデート相手に気付かれないよう会話を録音し、AIチャットボットに分析させて恋愛戦略を最適化していたことが明らかになった。",
+        "background": "この男性「カイル」はまずAIでHingeのプロフィール写真を改善してマッチ数を増やしていたが、2回目以降のデートで相手に去られることに悩み、会話を録音してAIの助言を求めるようになった。",
+        "points": [
+          "文字起こしアプリ「Granola」でスマホを伏せて秘密裏に録音し、その記録をAnthropicのClaudeに読み込ませて「デート後インテリジェンスレポート」を作成させていた",
+          "ニューヨーク州は一方の同意のみで録音が合法な『一方当事者同意州』のため法的には問題なかったが、デート相手からは「許可なく録音するのは許されない」「AIに依存しすぎる人とは付き合えない」と批判された",
+          "本人も録音を後悔していると述べたが、今年10月にはHingeおよび運営元Matchの他サービス（Tinder、The League）からアカウントを永久停止された"
+        ],
+        "importance": "AIチャットボットを個人的な人間関係の分析や意思決定に深く組み込む動きが広がる中、同意やプライバシーといった倫理的境界線をどこに引くべきかという課題を浮き彫りにしている。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "2026-11-29T15:36:00+00:00",
+      "rss_summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "summary": {
+        "title_ja": "インドのバイブコーディング企業Rocket、12月末で事業終了へ",
+        "overview": "Lovableやreplitと競合してきたインドのAIスタートアップRocketが、12月31日をもって事業を終了すると利用者に通知した。",
+        "background": "2021年にDhiWiseとして設立され、昨年ビジネスモデルを転換してバイブコーディングプラットフォームを開始。SalesforceVenturesやAccel主導で1500万ドルを調達し急成長を掲げていたが、CEOヴィシャル・ヴィラニ氏が9月末に重い心疾患を患い、資金調達ラウンドが中止となった。",
+        "points": [
+          "資金調達では年間経常収益6000万ドルを投資家に提示していたが、財務デューデリジェンスで実際は数百万ドル規模にとどまるとの報道があり、同社はこれを否定している",
+          "法務デューデリジェンスでは問題は見つからなかったものの、財務面の精査はCEOの健康問題で未完了のまま調達が凍結された",
+          "資金繰りが数カ月分しか残っておらず、CEO不在で次期プラットフォーム開発も継続できないと判断し、外部機関主導での秩序ある清算を選択した"
+        ],
+        "importance": "急成長を遂げたAIコーディング支援スタートアップが、創業者の健康問題と収益報告への疑義を契機に短期間で破綻した事例であり、同分野の資金調達環境や企業統治の脆弱性を浮き彫りにしている。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-29T21:43:48+00:00",
+      "rss_summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
+      "summary": {
+        "title_ja": "ジェンセン・ファンCEO、今週議会で証言へ",
+        "overview": "Nvidiaのジェンセン・ファンCEOが今週、上下両院議会での証言に臨むことが明らかになった。火曜日に下院の非公開会合、木曜日に上院での公開公聴会が予定されている。",
+        "background": "Nvidia法務顧問のティム・テター氏も水曜日に下院特別委員会での非公開聴取を受ける予定で、ファン氏のCEO復帰や中国関連の疑惑を巡り議会の関心が高まっている。",
+        "points": [
+          "火曜日は下院の情報・外交委員会など3委員会合同の非公開会合で、中国のスパイ疑惑のあるアリス・ファン氏との関係や、中国への転売懸念があるチップ販売について追及される見通し。",
+          "木曜日には上院銀行委員会の公開公聴会に出席し、より広く社会的な注目を集める形で証言する予定。",
+          "民主党のシューマー上院院内総務や下院民主党はファン氏を厳しく追及する姿勢を示しており、共和党内でもトランプ大統領による復帰圧力疑惑に懐疑的な声が上がっている。"
+        ],
+        "importance": "AI半導体の輸出管理や中国との技術流出問題に加え、トランプ政権とNvidiaの関係性にも焦点が当たることで、超党派での追及が強まり、今後の対中輸出規制や企業統治のあり方に影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "published": "2026-11-29T18:23:27+00:00",
+      "rss_summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+      "summary": {
+        "title_ja": "『ヴィジョンクエスト』、WandaVision三部作に満足の結末",
+        "overview": "MarvelのDisney+新作ドラマ『VisionQuest』が、WandaVisionに始まる三部作を感動的に締めくくる良作として評価されている。",
+        "background": "WandaVisionでワンダがヴィジョンを魔法で蘇らせ、続編『Agatha All Along』で魔女アガサとワンダの息子ビリーの物語が描かれた後、再構築された新ヴィジョンの行方を描く作品として本作が制作された。",
+        "points": [
+          "物語は数年後のエジンバラが舞台で、人間の姿で暮らすヴィジョンが前身の記憶と向き合うため、毎晩マインドスペースに戻る設定になっている。",
+          "マインドスペースにはトニー・スタークが開発したE.D.I.T.H.、J.A.R.V.I.S.、F.R.I.D.A.Y.、U.、D.U.M.-E.といった旧AIたちが人間のアバター姿で登場し、過去のMCU作品との繋がりを補強している。",
+          "プロットはやや複雑だが、全体としてはWandaVision三部作を感情的に完結させる満足度の高い作品に仕上がっている。"
+        ],
+        "importance": "迷走気味と評されてきたMarvelの『マルチバース・サーガ』において、WandaVision系作品は数少ない成功例とされており、本作の高評価はシリーズ全体の信頼回復につながる可能性がある。"
+      }
+    }
+  ]
+}
