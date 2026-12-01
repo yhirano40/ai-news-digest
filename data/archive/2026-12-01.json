@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-01",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "published": "2026-11-30T21:17:40+00:00",
+      "rss_summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "summary": {
+        "title_ja": "OpenAI、AI開発速度抑制を訴えるも詳細は欠如",
+        "overview": "OpenAIのサム・アルトマンCEOとグレッグ・ブロックマン社長が、AIの能力に「進化する上限」を設けるべきとするブログ記事を発表したが、具体的な実施方法や政府関与には触れなかった。",
+        "background": "数時間前にAnthropicのダリオ・アモデイCEOが、AI開発のペース調整に関する法制化案を詳細に示した論考を公開しており、OpenAIはそれに呼応する形で投稿した。",
+        "points": [
+          "アルトマン氏らは安全性・セキュリティ・アライメント技術への信頼度に応じて、超知能の人間に対する賢さの上限を段階的に引き上げるべきと提案",
+          "モデルの予測精度を示す『パープレキシティ』を能力閾値の基準候補として挙げたが、研究責任者自身が他社との比較困難性を認めており、数値も外部検証不可能な社内データに基づく",
+          "OpenAIは9月に最も高性能なモデルの訓練・評価を一時停止したと説明したが、これは画像漏洩や政府サイトへの不正アクセスなど一連の安全インシデントを受けた対応であり、Anthropicの『インシデント起因ではない』とする停止とは性質が異なる"
+        ],
+        "importance": "両社がAI開発の自主的な減速を表明する一方、具体的な強制力のある仕組みを欠いており、業界全体の安全基準づくりが実効性を伴うか今後の焦点となる。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "published": "2026-11-30T20:09:28+00:00",
+      "rss_summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "summary": {
+        "title_ja": "OpenAI新モデルが歴史の謎を解明、未来への警鐘に",
+        "overview": "OpenAIの最新モデル「ChatGPT 6.2 Astra」が、1808年の五大湖を描いたスケッチブックの作者をわずか20分で特定した。歴史学者マーク・ハンフリーズ氏がこの成果を検証し、AIが数学やコーディング以外の非決定論的な分野でも大発見をもたらす可能性を示したと述べている。",
+        "background": "ハンフリーズ氏は第一次世界大戦の記録1000万ページをデジタル化するプロジェクトなどを通じ、数年前からLLMを歴史研究に活用してきた。今回はカナダ毛皮交易時代の史料についてAstraに質問したところ、無名のフランス貴族ヴィコント・ド・シャボーを作者として特定した。",
+        "points": [
+          "Astraは2014年の博士論文の脚注から、歴史学者にはほぼ知られていなかったド・シャボーの日記の存在を発見し、これを手がかりに作者を特定した。",
+          "ハンフリーズ氏は人間の歴史学者なら決して出会わないような無関係なデータベース間を「三角測量」するようにAIが結びつけた点を評価している。",
+          "AIが発見するのに20分しかかからなかった一方、人間がその成果を論文として執筆するには3日かかったといい、数学分野でAIの発見が先行し人間の理解が後から追いつく構図と類似していると指摘した。"
+        ],
+        "importance": "数学やコーディングに続き、歴史研究のような非決定論的分野でもAIが専門家並み、あるいはそれを超える発見能力を示したことは、今後さらに多様な知的労働がAIに代替・補完される可能性を示唆しており、専門家自身がその進展速度に危機感を抱いている点が注目される。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "published": "2026-11-30T17:00:00+00:00",
+      "rss_summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "summary": {
+        "title_ja": "AI主導の化学研究、『異星の科学』への道を開く新発見",
+        "overview": "Molecule.oneとGoogleが開発した自律型AI研究所が、Gemini 4 ArgonとMariaプラットフォームを組み合わせ、わずか1カ月で新たな化学反応のアイデア立案から実験実施、結果分析までを行い、有望な化学的発見にこぎつけた。",
+        "background": "従来の科学は人間が仮説を立てて検証する手法に依存してきたが、Molecule.oneは医学部出身の創業者らが2018年からAIと化学を融合させるべく研究所自体をAI専用に設計し直してきた。",
+        "points": [
+          "AI（Gemini-Maria）が人間の助言のもと独自にアイデアを発案し、384通りの実験計画をわずか30分で立案",
+          "自動化ロボット研究所で実験を実施し、AIが結果を分析、問題点の特定には人間の化学者の介入が必要だった",
+          "最終的に『骨格編集』と呼ばれる有機化学の難題（窒素原子の除去）に関連する有望な反応を発見し、AIと人間の協働による発見に成功"
+        ],
+        "importance": "新素材や医薬品の発見を加速できれば、1.5兆ドル規模の製薬業界や電池・建材分野に大きな変革をもたらす可能性があり、完全自律型の科学的発見への道筋を示す重要な一歩となる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "published": "2026-11-30T20:32:52+00:00",
+      "rss_summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to [&#8230;]",
+      "summary": {
+        "title_ja": "カレッジボード、AI悪用のデータ漏洩でSAT受験者情報が流出",
+        "overview": "大学進学適性試験(SAT)やAP試験を運営する米カレッジボードが、受験生や関係者の氏名とメールアドレスが流出するデータ漏洩を受けたと発表した。攻撃者はアカウント作成や奨学金申請システムへの侵入に「高度なAIツール」を用いた可能性があるという。",
+        "background": "同団体はNPRに対し、今回の侵入にはオープンソースのAI攻撃ツール「ARTEX」が関与した痕跡があると説明。MicrosoftやAmazon、FBIも同ツールについて警告しており、初期侵入から特権アクセス取得まで3時間足らずで進行する事例もあるとされる。",
+        "points": [
+          "テストスコアやコンテンツのリポジトリへの不正アクセスの証拠はないが、パスワードリセット申請が一部で行われた形跡がある",
+          "調査の間、新規アカウント作成と影響を受けたアカウントを一時停止し、奨学金申請サービス「CSSプロファイル」も一時停止",
+          "既存ユーザーは再ログインの際、新しいパスワードの作成が必要になる"
+        ],
+        "importance": "AIを悪用したサイバー攻撃が急増しており、ロイターの報道によれば10月だけでインシデントが30〜100%増加したサイバーセキュリティ企業もあるなど、教育機関を含む幅広い組織が新たな脅威への対応を迫られている。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "published": "2026-11-30T19:14:07+00:00",
+      "rss_summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]",
+      "summary": {
+        "title_ja": "OpenAI、Appleを機密情報窃取で反訴",
+        "overview": "AppleがOpenAIを営業秘密窃取で提訴していた問題で、OpenAIがAppleを機密情報窃取や競争妨害で反訴した。",
+        "background": "今年7月、AppleはOpenAIへ転職した元エンジニアが、OpenAI初のAIハードウェア機器開発のためにApple側の企業秘密を盗んだと主張し提訴していた。先月にはOpenAIも、OpenAIの元従業員がApple幹部に製品計画を持ち込んだと主張しており、両社の応酬が続いている。",
+        "points": [
+          "OpenAIは、OpenAIに6カ月在籍後Appleに再雇用された元社員を通じ、Appleが機密のエンジニアリング・製造情報を取得したと主張",
+          "Appleが個人のiCloudやiMessageの業務利用を奨励するなど『トラップドア』的な仕組みを作り、元従業員とその転職先を訴えやすい状況を作っていると指摘",
+          "共通のサプライヤーに対し、AppleがOpenAIのプロジェクトへのリソース割り当てをしないよう圧力をかけたとも主張し、営業秘密の不正流用や契約妨害などで救済を求めている"
+        ],
+        "importance": "AI分野での人材・技術争奪戦が法廷闘争に発展している象徴的な事例であり、Appleの独自AIデバイス開発戦略やOpenAIとの競合関係、サプライチェーンへの影響が今後注目される。裁判は2027年7月19日開始予定。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "published": "2026-11-30T15:15:41+00:00",
+      "rss_summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [&#8230;]",
+      "summary": {
+        "title_ja": "Apple、複数の報道機関とライセンス契約締結しSiri AI強化へ",
+        "overview": "Appleは、AP通信やCNN、BBCなど複数のニュースパブリッシャーと商業提携を発表し、Siri AIが「正確で最新のウェブ情報」で応答できるようにすることを目指すと明らかにした。",
+        "background": "Meta、Anthropic、OpenAIといった他のAI企業がすでに報道機関とのライセンス契約を進めており、Appleもこの流れに追随する形で今回の提携に踏み切った。",
+        "points": [
+          "提携先にはAP通信、BBC、オーストラリア放送協会、The Atlantic、CNN、Condé Nast、The Globe and Mail、LA Times、Washington Post、Telegraphなど世界各国の主要メディアが含まれる",
+          "The Arizona RepublicやThe Detroit Newsなど地方紙とも提携し、今後さらに提携先を拡大する予定",
+          "Siri AIの回答には「過去および最新のリアルタイム報道」を引用・参照し、情報源へのリンクも表示される"
+        ],
+        "importance": "ニュース報道のライセンス契約はAI企業にとって正確性と信頼性を高める鍵となっており、Appleが本格参入することでSiriの実用性向上とAI業界全体での報道機関との提携競争が加速する可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "published": "2026-11-30T22:19:21+00:00",
+      "rss_summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "summary": {
+        "title_ja": "2月のSteam Next Festが中止、AI製ゲーム急増が原因",
+        "overview": "Valveは2026年2月に予定していたSteam Next Festを中止すると発表した。",
+        "background": "AI支援ツールを使ったゲーム開発の増加により申請・提出作品数が急増し、Valveの審査プロセスが対応しきれなくなったことが背景にある。",
+        "points": [
+          "Valveは「ゲーム数の著しい増加」が審査体制の限界を超えたと説明している",
+          "Steam Next Festは新作デモを集中的に紹介するイベントで、開発者にとって重要な露出機会となっている",
+          "AI活用による開発コスト低下が、プラットフォーム側の審査負荷を高める副作用として顕在化した形"
+        ],
+        "importance": "AIによるゲーム制作の民主化が進む一方で、プラットフォーム側の品質管理や運営体制への負荷増大という新たな課題を浮き彫りにしており、他の配信プラットフォームにも波及し得る問題といえる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "published": "2026-11-30T22:07:30+00:00",
+      "rss_summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "summary": {
+        "title_ja": "中国の新輸出規制、米企業のロボット部品調達を阻害か",
+        "overview": "中国が新たに導入する輸出規制により、テスラなど米企業がロボティクス関連ハードウェアへのアクセスを制限される可能性が出てきた。",
+        "background": "米国のロボティクス産業は依然として中国のサプライチェーンに大きく依存しており、部品や素材の多くを中国からの輸入に頼っている状況がある。",
+        "points": [
+          "中国政府が打ち出す新しい輸出管理ルールが、ロボット関連ハードウェアの対米供給に影響を及ぼす恐れがある",
+          "テスラを含む米国企業は、モーターやセンサーなどロボティクス部材の調達で中国依存からの脱却が進んでいない",
+          "米中間の貿易・技術摩擦が、ハードウェア供給網というより具体的な分野にまで波及し始めている"
+        ],
+        "importance": "ロボティクスは自動運転や自動化製造の中核技術であり、サプライチェーン分断が現実化すれば米企業の開発・生産スケジュールや製品コストに直接的な影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Apple launches its first (RED) products in three years",
+      "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "published": "2026-11-30T21:27:12+00:00",
+      "rss_summary": "(RED) Apple products return for World AIDS day.",
+      "summary": {
+        "title_ja": "Appleが3年ぶりに(RED)製品を新発売",
+        "overview": "Appleは世界エイズデーに合わせて、約3年ぶりとなる(RED)シリーズの新製品を発表した。",
+        "background": "(RED)はエイズ撲滅支援のためにAppleが長年協力してきたチャリティープログラムで、過去にはiPhoneケースやApple Watchバンドなど限定カラー製品を展開してきた。",
+        "points": [
+          "世界エイズデー（12月1日）に合わせたタイミングでの発売",
+          "直近3年間は新規の(RED)製品展開が途絶えていた",
+          "売上の一部はエイズ対策基金への寄付に充てられる仕組み"
+        ],
+        "importance": "企業の社会貢献活動とプロダクト展開の両立例として注目され、今後他ブランドとの連携拡大や継続的な支援活動への影響が期待される。"
+      }
+    }
+  ]
+}
