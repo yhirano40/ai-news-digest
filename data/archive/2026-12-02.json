@@ -162,6 +162,168 @@
         ],
         "importance": "この発見は直ちに暗号の安全性を脅かすものではないが、NISTなどが推奨してきたポスト量子暗号標準の理論的な安全性マージンが薄くなったことを示しており、今後の暗号設計において構造化格子から非構造化格子への移行など、長期的な見直しを迫る可能性がある。"
       }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "published": "2026-12-02T14:35:00+00:00",
+      "rss_summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "summary": {
+        "title_ja": "OpenAI、AIエージェント「Dots」をChatGPT Plusに展開",
+        "overview": "OpenAIは、9月に発表したAIエージェント「Dots」をChatGPT Plus加入者向けに提供開始した。欧州経済領域（EEA）、英国、スイスのユーザーも利用可能になる。",
+        "background": "DotsはMetaの「Muse」など他社の人気AIアシスタントに対抗して登場したエージェントで、独自の仮想コンピューターを持ち、ChatGPTやCodexでの過去の会話から好みを記憶して動作する。",
+        "points": [
+          "Slack、Google Drive、Gmail、OpenTable、Figma、Instacartなど1万以上のプラグインと連携し、レストラン予約や買い物、メール作成などのタスクを代行できる",
+          "新たに進行中タスクの監視・停止が可能な「アクティビティビュー」を追加し、1Passwordなどと連携したログイン代行や、米国のPlusユーザー向けにChatGPT Walletでの購入機能も導入",
+          "Dots専用のメールアドレスを近く付与し、スケジュール管理や転送メールの処理、会議への参加・リアルタイム応答などを可能にする予定"
+        ],
+        "importance": "ChatGPTは週間アクティブユーザー12億人、有料会員1億人超に達しており、Dotsの一般提供拡大はOpenAIがAIエージェント市場での競争力を高める重要な一歩となる。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "published": "2026-12-02T14:00:00+00:00",
+      "rss_summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "summary": {
+        "title_ja": "AWS、AnthropicのClaudeをオンプレミス提供へ初対応",
+        "overview": "AWSとAnthropicはre:Inventで、企業が自社データセンター内でClaudeを稼働できる新サービスを発表した。AWSの「AI Factories」とAI管理サービス「Bedrock」を通じて提供される。",
+        "background": "AI Factoriesは従来のプライベートクラウドに相当し、AWSのTrainiumチップやNvidia GPU、ネットワーク・ストレージなどのAWSサービスを顧客自身のデータセンターで稼働させる仕組みで、高度なセキュリティが求められる業界向けに展開されてきた。",
+        "points": [
+          "新サービス「Claude Managed Agents for Amazon Bedrock」により、企業は自社AWSインフラ内でClaudeベースのエージェントを運用可能になる",
+          "新型のAmazon独自ハードウェア「Nitro v7」によりワークロードが分離され、プロンプトや出力、ファイルなどの企業データをAWSやAnthropicが取得・利用できない仕組みが構築された",
+          "このデータ保護の仕組みが、Anthropicが初めてClaudeのオンプレミス展開を許可した理由の一つとされる"
+        ],
+        "importance": "オープンウェイトモデルへの移行が進む中、Anthropicは厳格な規制下にある大企業のデータセンターにも進出できるようになり、クローズドモデルとしての競争力維持につながる重要な一手となる。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "published": "2026-12-02T13:01:50+00:00",
+      "rss_summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "summary": {
+        "title_ja": "アンバニ系Jio、アクセンチュアと480億円規模のAI合弁で米企業市場に参入",
+        "overview": "インドのリライアンス傘下Jio Platformsとアクセンチュアが、米国・欧州企業向け業務自動化AI製品を開発する合弁会社を設立する。出資額は両社各2億4000万ドル、総額4億8000万ドル規模となる。",
+        "background": "新会社はまずリライアンス傘下の通信・小売・エネルギー事業でAI製品を開発・検証し、その後他の顧客向けに適用する方針で、2027年半ば〜後半の事業開始を見込む。",
+        "points": [
+          "通信分野ではネットワーク管理から顧客対応まで、小売分野では調達・サプライチェーン・店舗・EC運営までを自動化対象とする",
+          "製品は顧客の既存システム上で稼働し、事前定義されたワークフローと制御のもと顧客チームと合同で統合・検証を行う",
+          "元アクセンチュア幹部のSenthil Ramani氏が新会社を率い、価格体系は非公開ながら具体的な業務成果をあらかじめ約束する方針"
+        ],
+        "importance": "リライアンスはMetaやGoogleとも既にAI・クラウド分野で提携しており、今回のアクセンチュアとの合弁は同社がインド国内に留まらず米欧の企業向けAI市場に本格進出する動きとして注目される。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "published": "2026-12-02T14:30:00+00:00",
+      "rss_summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
+      "summary": {
+        "title_ja": "OpenAI、AIエージェント「Dots」を月額20ドルのPlusプランに拡大",
+        "overview": "OpenAIは常時稼働型AIエージェント「Dots」を、月額20ドルのChatGPT Plusプランでも利用可能にすると発表した。これまで月額100ドル以上のProプランやBusiness Premium、Enterpriseユーザー限定だった。",
+        "background": "Dotsは2025年9月に初めてPro向けに提供開始されたAIエージェントで、タスクを任せられる「一般ユーザー向けのCodex」とも評される機能。競合のMeta製エージェント「Muse」は無料提供されている中、OpenAIも利用価格の引き下げに踏み切った。",
+        "points": [
+          "欧州経済領域(EEA)、英国、スイスでもDotsの提供を開始",
+          "Dotsの作業内容を追跡できるアクティビティトラッカーや、Dots専用メールアドレス機能を近日追加予定",
+          "ChatGPTモバイルアプリのタブバーを刷新し、Home・Dots・Exploreタブを新設（まずPro・Plus・Business向けに展開）"
+        ],
+        "importance": "無料ユーザーへの提供時期は未定なものの、価格の引き下げによりAIエージェント機能がより多くのユーザー層に広がり、Meta「Muse」など他社エージェントサービスとの競争が一層激化すると見られる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "published": "2026-12-02T12:27:57+00:00",
+      "rss_summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search [&#8230;]",
+      "summary": {
+        "title_ja": "Google、検索やDiscover、AIモードでお気に入りサイトを見つけやすく",
+        "overview": "Googleは、ユーザーが好むウェブサイトのコンテンツを、トップニュースやDiscover、AIモード、AI Overviewsで横断的に表示できる新機能「Favorites」を導入すると発表した。",
+        "background": "この機能は、昨年開始された「Preferred Sources」と、Discoverフィードの「Follows」機能を統合したもので、Preferred Sourcesの利用は今年7倍に増加し、選択したサイトへのクリック率も2倍になっているという。",
+        "points": [
+          "Googleアカウントのソース設定ページからFavoritesを追加でき、既存のPreferred Sourcesやフォロー中の発行元は自動的に移行される",
+          "Favoritesに登録されたサイトは、AIモードやAI Overviews上で青いチェックマークバッジで強調表示される",
+          "Search Consoleにも新たなインサイト機能が追加され、AI OverviewsやAIモード経由のクリック数・クリック率を発行元が確認できるようになる"
+        ],
+        "importance": "AI要約機能が従来の検索トラフィックに大きな打撃を与える「Google Zero」問題が懸念される中、発行元が自サイトのAI検索での露出状況を把握し、読者との関係を維持するための新たな手段となる可能性がある。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Will Congress hunt Jensen Huang for sport?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+      "published": "2026-12-02T12:00:00+00:00",
+      "rss_summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of [&#8230;]",
+      "summary": {
+        "title_ja": "ジェンセン・ファン氏、議会の標的に？Nvidiaを巡る不祥事の数々",
+        "overview": "NvidiaのCEOジェンセン・ファン氏が議会で非公開証言を行い、不倫問題や中国への規制対象チップ流出疑惑への関与について追及された。ファン氏は輸出規制の緩和こそが米国の利益になると主張し、疑惑については明確な否定を避けた。",
+        "background": "ファン氏の不倫問題発覚後にNvidiaへ復帰したことを機に、幹部の不適切な関係や中国企業への規制チップ流出疑惑が次々と表面化。Super Microなど複数企業が絡む複雑な人脈とビジネス関係が問題を一層複雑にしている。",
+        "points": [
+          "ファン氏は複数の不倫を取締役会に告白したと報じられ、グローバル営業責任者の不適切交際や、スパイ疑惑のある「アリス・ファン」氏との関係も浮上している。",
+          "Nvidiaは『規制対象チップを中国へ転用すると認識していた顧客には販売していない』と主張するが、具体的な否認にはなっておらず、疑惑を払拭できていない。",
+          "トランプ大統領がファン氏の取締役会復帰に直接介入したとされ、Nvidiaからホワイトハウスへの2500万ドルの寄付や大統領自身のNvidia株保有も絡み、利益相反の懸念が指摘されている。"
+        ],
+        "importance": "ファン氏がAI業界全体とトランプ政権下のテック規制の象徴的存在となったことで、2028年大統領選を見据える政治家にとって格好の追及対象となり、今後の議会調査やAI規制論議に大きな影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Professor says West Point fired him for challenging climate science censorship",
+      "link": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+      "published": "2026-12-02T14:01:21+00:00",
+      "rss_summary": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+      "summary": {
+        "title_ja": "西点軍校教授、気候科学検閲に異議を唱え解雇されたと提訴",
+        "overview": "米陸軍士官学校（West Point）で17年間教鞭を執った気候科学教授アダム・カルクスタイン氏が、人為的気候変動への言及を禁じる口頭命令に異議を唱えたことで解雇されたとして、学校と現旧幹部3人を相手取り訴訟を起こした。",
+        "background": "2025年5月、カルクスタイン氏は終身在職権を剥奪されると告げられ、表向きは人員削減とされたが、本人は専門分野である気候科学が理由だと考えていた。同年秋、気候学の授業から人為的要因に関する内容をすべて削除するよう口頭で指示され、不本意ながら従ったという。",
+        "points": [
+          "訴訟は2026年8月、ニューヨーク州南部地区連邦地方裁判所に提起され、言論の自由を保障する憲法修正第1条違反を主張している",
+          "カルクスタイン氏は75万ドルの研究助成金の最中に解雇され、士官学校の文民教員（全体の20％）の一人だった",
+          "トランプ政権が気候科学に否定的な姿勢を取っていることが訴訟内で背景として指摘されている"
+        ],
+        "importance": "軍の高等教育機関における学問の自由と政治的圧力の衝突を象徴する事例であり、国家安全保障上重要とされる気候変動教育の扱いを巡る議論に影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "published": "2026-12-02T13:00:22+00:00",
+      "rss_summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+      "summary": {
+        "title_ja": "UberがラスベガスでMotionalのロボタクシー配車を開始",
+        "overview": "Uberはラスベガスで、現代自動車傘下のMotionalが開発したアイオニック5ロボタクシーの配車サービスを開始した。これによりWaymoやZooxに続き、同地域で3社目のロボタクシーサービスとなる。",
+        "background": "Motionalは2020年に現代自動車とAptivが設立し、当初はLyftと提携してアイオニック5によるロボタクシー展開を計画していたが、2024年に組織再編を行いUber・Lyft双方との運行を一時停止。その後、現代自動車とUberからの新たな出資を受け、2026年初めから安全運転手付きの運行をUber限定で再開していた。",
+        "points": [
+          "対象車両は現代アイオニック5で、Motional開発の自動運転システムを搭載し、完全無人運行を予定",
+          "UberX、Uber Electric、Uber Comfort、Uber Comfort Electricでの配車時に、サービスエリア内であればロボタクシーが自動的に割り当てられる場合があり、利用者は人間ドライバーへの変更も選択可能",
+          "Waymoもアイオニック5を採用した経緯があるが、現在はZeekr製ミニバンに移行している"
+        ],
+        "importance": "ラスベガスはWaymo、Zoox、Motionalという複数のロボタクシー事業者が競合する実証都市となっており、Uberのプラットフォームを通じた展開拡大は自動運転サービスの実用化・普及を加速させる重要な動きといえる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Do adults need a measles booster vaccine? It's complicated.",
+      "link": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+      "published": "2026-12-02T12:00:02+00:00",
+      "rss_summary": "The quick guide for protecting yourself against measles now that it's back",
+      "summary": {
+        "title_ja": "麻疹が再流行、成人にブースター接種は必要か?答えは複雑",
+        "overview": "米国で麻疹感染が急拡大しており、今年だけで少なくとも43件のアウトブレイクが発生、感染者数は1991年以来最多の6000人超、死者も15人以上に上っている。こうした中、成人へのブースター接種の必要性や乳幼児の早期接種について議論が高まっている。",
+        "background": "先月、国際保健当局は米国が2000年に達成した麻疹排除ステータスを失ったと正式に発表し、公衆衛生上の大きな後退として注目を集めた。ワクチン接種率が防御水準を下回る地域が増える中、冬場の集会シーズンを迎え感染拡大への懸念が強まっている。",
+        "points": [
+          "MMR（麻疹・おたふく風邪・風疹）ワクチンを2回接種することが最善の予防策で、1回で93%、2回で97%の予防効果があり、その効果は生涯続くとされる。",
+          "標準的な接種スケジュールは1回目を生後12〜15か月、2回目を4〜6歳で行うというものだが、曝露リスクがある場合は乳幼児への早期接種（生後6〜11か月での「ゼロ回目」接種）が推奨される。",
+          "成人向けブースター接種の必要性については、過去の接種歴やワクチンの種類によって状況が異なり、一律の答えが存在しないため「複雑」な問題となっている。"
+        ],
+        "importance": "麻疹は人類が知る中で最も感染力の強いウイルスの一つであり、米国での排除ステータス喪失は公衆衛生上の重大な後退を意味する。今後の感染拡大を防ぐためには、ワクチン接種率の回復と、成人・乳幼児への適切な接種戦略の明確化が急務となる。"
+      }
     }
   ]
 }
