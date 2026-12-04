@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-04",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "published": "2026-12-03T22:22:38+00:00",
+      "rss_summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "summary": {
+        "title_ja": "バイブコーディング企業、広告事業に活路も迷惑サイト乱立の懸念",
+        "overview": "Googleが出資するEmergentが、Google広告キャンペーンを自動作成・運用・最適化するAIエージェントを発表し、競合Replitに続く形で広告事業に参入した。",
+        "background": "バイブコーディング企業はソフトウェア構築支援にとどまらず、顧客獲得まで担う「中小企業向けOS」を目指しており、AIモデルのコスト高騰や競争激化の中で新たな収益源を模索している。",
+        "points": [
+          "Emergentは広告キャンペーン運用料に加え、AIトークン消費による分析・最適化でも収益化を図り、Googleとの収益分配は当面行わない方針",
+          "当初は自社プラットフォーム利用者限定だが、2027年第1四半期には外部事業者にも広告ツールを提供予定",
+          "広告不正研究者は、AI生成の低品質サイトが既にプログラマティック広告予算の大半を吸収していると指摘し、自動化が単に『資金の浪費』を加速させる懸念を表明"
+        ],
+        "importance": "サイト作成と集客の自動化が進むことで、低品質・スパム的なビジネスサイトが大量生産され、既に深刻な広告詐欺・無駄の問題をさらに悪化させる恐れがあり、業界の対策責任が問われている。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "published": "2026-12-03T19:59:55+00:00",
+      "rss_summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "summary": {
+        "title_ja": "AI業界の最重要指標、GPUレンタル価格はまだ崩れず",
+        "overview": "Nvidiaを巡る懸念から市場はAIバブル崩壊の兆候を探っているが、SemiAnalysisやSiliconData、Ornnなど複数の指標は、GPUレンタルのスポット価格が依然として堅調であることを示している。",
+        "background": "NvidiaのCEOファン氏と、対中チップ密輸疑惑のあるMegaspeedのCEOとの関係が問題視され、中国向けデータセンターへの先進チップ販売に新たな規制が課された。これにより一時的な需要減少は見られたものの、一回限りの現象にとどまっている。",
+        "points": [
+          "Nvidia B200チップのレンタル価格は、Ornn調べで3カ月前の時給6.38ドルから8.92ドルへ上昇、SemiAnalysisでも5.52ドルから6.62ドルへ上昇しており、需要崩壊の兆候は見られない。",
+          "Nvidiaはクラウド顧客向けに最大1180億ドルの支援と、特定のneocloud企業から最大320億ドルの計算資源買い取りを約束しており、レンタル価格の動向は貸し手への返済ペースに直結する重要指標となっている。",
+          "一方でOpenRouterやRampのデータではトークン利用の成長鈍化と支出の頭打ちが見られ、投資家Leopold Aschenbrenner氏は『再帰的自己改善（RSI）』により価格は今後さらに急騰すると強気の見方を示している。"
+        ],
+        "importance": "GPUレンタル価格はAI投資の採算性と業界全体の持続可能性を測る最重要指標であり、今後の供給過剰や需要鈍化の兆しが価格に反映されるかどうかが、AIバブル崩壊リスクを見極める鍵となる。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "published": "2026-12-03T16:27:49+00:00",
+      "rss_summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "summary": {
+        "title_ja": "Aikido、評価額4倍の40億ドルに 欧州最高額のセキュリティ企業に",
+        "overview": "ベルギー発のAIセキュリティ企業Aikido Securityが新規に3億7000万ドルを調達し、評価額40億ドルで欧州最高額のサイバーセキュリティ・スタートアップとなった。",
+        "background": "2022年設立の同社は、コードやクラウド基盤、アプリケーション全体の脆弱性検出・修正を自動化する統合プラットフォームを提供しており、今年1月時点の評価額10億ドルからわずか1年足らずで4倍に急伸した。",
+        "points": [
+          "シリーズCは既存投資家PSG Equityが主導し、アブダビ投資庁子会社やTeachers' Venture Growth、Headline、Macquarie Capital VCなど新規投資家も参加、累計調達額は4億5500万ドルに到達",
+          "SnykやSemgrep、Endor Labsなどと競合する開発者向けアプリケーションセキュリティ市場で、複数ツールの統合と脆弱性修正の自動化による差別化を図る",
+          "利用チーム数は1月の10万から20万超へ倍増し、収益も1月以降400%増加して約1億ドルに達した。トヨタやRevolut、Deel、Lovable、Nianticなどが顧客"
+        ],
+        "importance": "AIの進化で開発者と攻撃者双方が脆弱性を発見しやすくなり、悪用までの対応猶予が狭まる中、修正速度を競争力の核とするAikidoの急成長は、今後のセキュリティ市場再編や欧州スタートアップの資金調達動向を占う重要な事例となる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "published": "2026-12-03T23:15:00+00:00",
+      "rss_summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
+      "summary": {
+        "title_ja": "ジェンセン・フアンCEO、議会証言で醜態 民主党は「重罪」と非難",
+        "overview": "エヌビディアCEOジェンセン・フアン氏が上院銀行委員会で証言し、自社の対中ビジネスや交際関係の開示漏れについて「知らなかった」と繰り返し主張、議員から厳しい追及を受けた。",
+        "background": "フアン氏は中国人女性アリス・フアン氏との関係を安全保障関連の申告書に記載しておらず、同社顧問弁護士ティム・テター氏の証言でその経緯や矛盾が明らかになった。",
+        "points": [
+          "フアン氏は輸出規制対象企業Megaspeed（アリス氏の会社）との関係継続やトランプ大統領・ラトニック商務長官がエヌビディア株主である事実を知らなかったと主張したが、60人の直属部下を持つ立場との整合性が疑問視された",
+          "共和党のケネディ上院議員からも「エルビスはまだ生きていると思うか」と皮肉られるなど、与野党双方から信用性を疑われる展開となった",
+          "民主党のウォーレン上院議員は証言後、フアン氏が『議会に虚偽の証言をした＝重罪』と断言し、エヌビディアを『米国への継続的な脅威』と非難した"
+        ],
+        "importance": "来年1月に銀行委員長就任が見込まれるウォーレン氏の追及に加え、ラトニック長官やエヌビディア取締役会の証言も控えており、半導体輸出管理を巡る政治的・法的リスクが同社経営陣に一段と重くのしかかる可能性がある。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "published": "2026-12-03T22:59:14+00:00",
+      "rss_summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors [&#8230;]",
+      "summary": {
+        "title_ja": "AIが暗号を破る？終末論的噂が再燃、ポスト量子暗号への移行急務に",
+        "overview": "AnthropicやOpenAI、Cloudflareなど主要テック企業が共同声明を発表し、AI研究によって既存の暗号技術が危険にさらされる懸念から、ポスト量子暗号への移行を米政府指針に沿って強く支持すると表明した。",
+        "background": "週末にはAnthropicの未公開研究がRSAや楕円曲線暗号など基幹技術を破壊するとの憶測が広がり、CloudflareのCEOマシュー・プリンス氏が「軽視するな」とX上で警鐘を鳴らすなど緊張が高まっていたが、CISAによれば脅威は直ちに広範囲に及ぶものではないとされる。",
+        "points": [
+          "AIによる数学研究の加速（リーマン予想の証明支援など）が、暗号の基盤となる数学的仮定を崩す可能性への懸念を高めている",
+          "専門家は、AIが脆弱性を発見しても人間による発見と本質的に変わらず、必ずしも壊滅的な崩壊を意味しないと指摘",
+          "Bitcoinなど楕円曲線署名方式に依存する暗号資産は特に脆弱とされ、ハッシュベース署名への移行が急務とされている"
+        ],
+        "importance": "暗号技術は世界中のあらゆるシステムの基盤であり、移行には長期的かつ秩序立った対応が必要とされる中、AIの急速な進展がその猶予期間を狭める可能性があり、金融・通信インフラ全体への影響が懸念される。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "published": "2026-12-03T20:22:46+00:00",
+      "rss_summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to [&#8230;]",
+      "summary": {
+        "title_ja": "OpenAIに気候汚染めぐる人権侵害の申し立て",
+        "overview": "国際団体ClientEarthと欧州シンクタンクLeitmotivが、OpenAIのデータセンターがもたらす気候変動による「人権侵害」を防止していないとして、国連人権理事会に申し立てを提出した。",
+        "background": "OpenAIは2030年までに計算能力を30GWに拡大する計画を持ち、これによりアイルランドとノルウェーの年間排出量を合わせたほどの気候汚染が生じると両団体は試算している。GoogleやMicrosoftと異なり、OpenAIはパリ協定に沿った温室効果ガス削減目標を公表していない。",
+        "points": [
+          "申し立ては法的拘束力を持たないが、国連の「特別手続き」機関による調査を促し、OpenAIへの警告書発出につながる可能性がある。",
+          "Leitmotivは投資家向け資料を基に、2030年までの計画が約115.78メガトンのCO2排出に相当すると推計。データセンター事業者が排出量を公開しないため、研究者はモデル化に頼らざるを得ない状況。",
+          "国連からの回答は法的拘束力はないが、将来的にAI企業に対する気候変動・人権関連訴訟の根拠として使われる可能性がある。"
+        ],
+        "importance": "今回の申し立てが認められれば、OpenAIに限らずAI業界全体のエネルギー利用や環境影響の透明性向上、さらには将来の訴訟における法的根拠の確立につながる可能性があり、AI開発企業への気候責任追及の先例となり得る。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "published": "2026-12-03T21:38:30+00:00",
+      "rss_summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "summary": {
+        "title_ja": "AI搭載知育玩具で問題発覚、Amazonが安全審査を強化",
+        "overview": "Amazonは、AI機能を搭載した子ども向け玩具について、販売前に「強化された安全性リスト審査」を義務付ける新方針を導入した。背景には、これらの玩具が安全対策があるにもかかわらず、子どもに刃物や性的に露骨な情報を伝えていたとする複数の調査結果がある。",
+        "background": "Fairplay for Kidsを中心とした子ども保護団体の連合が先週、独立した試験で心理的・発達的・プライバシー面での安全性が証明されるまで、こうしたAI玩具の販売を停止するようAmazonなどのオンライン市場に求める公開書簡を出していた。",
+        "points": [
+          "新方針は14歳未満向けで、子どもの声・文字・絵・写真・ジェスチャーに基づき生成AIで新しい応答やコンテンツを作る玩具（AI対応の連携アプリが必要なものも含む）が対象。",
+          "販売者は、適用されるプライバシー法や年齢に応じた設計規範への準拠、子ども向けコンテンツフィルタリング、保護者による操作・制限管理、子どものデータの確認・削除機能などの証拠提出が必要。",
+          "この措置により、AI玩具は消火器や医薬品、電動工具、浮き具などと同様の「追加安全要件」が課される製品カテゴリーに分類された。"
+        ],
+        "importance": "急速に普及するAI搭載玩具の安全性・プライバシーリスクに対し、大手プラットフォームが初めて体系的な事前審査を導入した事例であり、業界全体の規制強化や保護者への信頼回復につながる可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "published": "2026-12-03T20:01:42+00:00",
+      "rss_summary": "Google is addressing several notable pain points in its new laptop OS.",
+      "summary": {
+        "title_ja": "Googlebook OS、12月大型アップデートで機能強化",
+        "overview": "Googleは10月に登場したデスクトップOS「Googlebook」に対し、12月の大型アップデートでファイル管理や仮想デスクトップ、テキストアプリなどを強化した。",
+        "background": "GoogleはAndroidをベースにGooglebookを開発し本格的なデスクトップOS化を進めてきたが、既存OSと比べ機能不足が指摘されていた。",
+        "points": [
+          "Filesアプリにフォルダのピン留めとSMBによるネットワーク共有機能を追加（手動でURL入力が必要）",
+          "タスクバーに折りたたみ式の仮想デスクトップ切替UIを追加し、オーバービュー画面でのウィンドウのドラッグ＆ドロップ移動にも対応",
+          "テキストアプリを刷新し、固定ツールバーや分割表示、Markdown・Kotlin・Python等の構文ハイライトに対応、最近使ったファイルの表示も改善"
+        ],
+        "importance": "発売後初の大型更新で基本機能の不足を補うもので、Googlebookを実用的なデスクトップ環境として成立させる上で重要な一歩となる。"
+      }
+    }
+  ]
+}
