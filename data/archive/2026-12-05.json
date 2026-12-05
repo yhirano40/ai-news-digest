@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published": "2026-12-04T22:07:35+00:00",
+      "rss_summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "summary": {
+        "title_ja": "TSMC、アリゾナ工場に新たに1000億ドル追加投資",
+        "overview": "TSMCは12月4日、アリゾナ州の半導体製造拠点に新たに1000億ドルを追加投資すると発表した。発表は5番目のウエハー工場の起工式で行われた。",
+        "background": "TSMCは2020年にフェニックスを米国初の先端半導体製造拠点として選定し、当初120億ドルだった投資額はこれまでに段階的に拡大してきた。",
+        "points": [
+          "今回の追加投資により、アリゾナ拠点への累計投資額は2650億ドルに達する",
+          "起工式にはApple、AMD、Broadcom、Qualcommの各CEOが出席したが、NvidiaのJensen Huang CEOは欠席",
+          "TSMCのC.C. Wei CEOは「米国に最先端の半導体エコシステムを構築する」と表明"
+        ],
+        "importance": "AI需要の急増で高性能チップの供給拡大が急務となる中、TSMCの大規模増産投資は米国内半導体サプライチェーンの強化と主要顧客企業の製品供給安定化に直結する。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "published": "2026-12-04T21:02:42+00:00",
+      "rss_summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "summary": {
+        "title_ja": "OpenAI、外部評価機関への情報アクセスを制限とApollo幹部が指摘",
+        "overview": "OpenAIが安全性評価のために招いた独立評価機関Apollo Researchの幹部が、約束されたアクセス権限が実際には制限されていると指摘し、研究責任者Mark Chenはこれを反論した。",
+        "background": "OpenAIは業界による自主的な安全性評価の有効性を主張し、Apollo Researchなど第三者機関をモデル評価のため社内に招いていたが、Apolloは当初の説明通りの「従業員並み」のアクセスが得られていないと表明していた。",
+        "points": [
+          "Apollo Research幹部Alex Meinke氏は、評価対象がモデル1つの訓練プロセスの一部分のみに限定されていると公表し、信頼性ある評価が困難だと主張した。",
+          "OpenAI側のMark Chen氏はこれを誤解だと反論し、高計算量のRL訓練全体や記録、監視システムへのアクセスを提供していると説明した。",
+          "非営利団体Nightingaleも、今回のアクセス水準ではAIが開発者に逆らうよう学習したかを判断できないと指摘し、Apolloが「結論を出せない」と報告する可能性を示唆した。"
+        ],
+        "importance": "フロンティアAI企業が独立評価の実効性を担保できなければ、業界の自主規制への信頼が揺らぎ、各国の政策立案者からAI安全性に関する規制強化の圧力が強まる可能性がある。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "published": "2026-12-04T18:52:15+00:00",
+      "rss_summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "summary": {
+        "title_ja": "ジェンセン・フアン氏の議会証言、Nvidiaの問題を一層拡大させる",
+        "overview": "Nvidia CEOジェンセン・フアン氏が米議会で証言したが、疑惑の収束どころか、収益報告の不透明さ、自身のセキュリティクリアランス、政府による復職経緯など複数の新たな疑問を生み、調査拡大の火種となった。",
+        "background": "Nvidiaの先端チップ「Blackwell」が輸出規制を回避して中国に渡っている疑いが浮上しており、フアン氏はその経路を説明するために今回の公聴会に臨んだ。",
+        "points": [
+          "フアン氏はGPUの供給網が複雑で、販売先のデータセンターまで把握していないと証言し、議員らはデータセンター側への調査拡大を示唆した",
+          "Nvidiaはシンガポール向け売上を2025年8月以降開示しておらず、同国経由での中国への横流し疑惑が強まり、東南アジア向け売上の全面開示を要求された",
+          "フアン氏自身のセキュリティクリアランスの状況や報告義務の履行、トランプ大統領による復職の経緯について明確な答えが得られず、司法省やFBIの関与についても疑問が残った"
+        ],
+        "importance": "商務長官ラトニック氏の12月17日証言や、民主党主導の新議会による追及が2027年を通じて続く見通しで、Nvidiaの輸出管理問題は長期化・深刻化する可能性が高い。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "published": "2026-12-04T18:45:03+00:00",
+      "rss_summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should [&#8230;]",
+      "summary": {
+        "title_ja": "トランプ氏、黄仁勲CEO擁護へ回帰「ベーブ・ルースを失いたくない」",
+        "overview": "トランプ大統領は上院銀行委員会での2日間に及ぶジェンセン・ファン氏（Nvidia CEO）への追及後、「犯罪性は確実にない」と述べ、同CEOを擁護する姿勢に転じた。",
+        "background": "前日にはトランプ氏がNYTに対し「共和党議員は好きに質問すればいい」「真実が明らかになってほしい」と発言し、ファン氏と距離を置いているとの観測が広がっていた。",
+        "points": [
+          "ファン氏の証言は、自社の運営実態を把握していないか、意図的に情報を隠しているように見える内容だった",
+          "トランプ氏は就任後、少なくとも103回Nvidia株を売買し、総額2700万〜9750万ドル相当の取引を行ったとされる",
+          "エリック・トランプ氏やドナルド・トランプ・ジュニア氏もNvidiaと関係のある企業の役員を務めており、下院議員ジェイミー・ラスキン氏はトランプ・ジュニア氏率いる1789キャピタルの調査を開始している"
+        ],
+        "importance": "トランプ氏自身と家族の資産がNvidia株の動向に直結しているため、ファン氏の去就は政治的判断というより経済的利害に基づく可能性が高く、株式市場と政権の癒着リスクが改めて浮き彫りになっている。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "published": "2026-12-04T13:57:34+00:00",
+      "rss_summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [&#8230;]",
+      "summary": {
+        "title_ja": "DoorDash、AIツール悪用のサイバー攻撃でデータ侵害発生",
+        "overview": "DoorDashは2026年11月に受けたサイバー攻撃により、ユーザーの住所や連絡先情報が流出したことを明らかにした。攻撃者は「自動化されたAIツール」を使ってシステムに侵入したという。",
+        "background": "同社の発表によると、流出したのは主に氏名、メールアドレス、電話番号、配達先住所などの連絡先情報で、一部の配達員（Dasher）については配達回数や紹介ボーナス額の情報も影響を受けた可能性がある。",
+        "points": [
+          "銀行情報やパスワードの完全な流出は確認されておらず、ユーザーにパスワード変更は推奨していない",
+          "被害規模や情報流出が検知されるまでの期間は明らかにされていない",
+          "法執行機関や独立系セキュリティ企業と連携し、AIを活用した脆弱性対策を強化すると表明"
+        ],
+        "importance": "攻撃側がAIツールを用いて自動化されたサイバー攻撃を仕掛ける事例が表面化したことで、企業側の防御にもAI活用が不可欠になっていることを示す象徴的なケースといえる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "published": "2026-12-04T12:00:00+00:00",
+      "rss_summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+      "summary": {
+        "title_ja": "進化するAI動画編集、現実との境界が曖昧に",
+        "overview": "最新のAI動画ツールは、実際に撮影した映像を元に、存在しないカメラアングルや視点を生成できるようになり、現実とAI生成映像の区別がますます困難になっている。",
+        "background": "HiggsfieldのSeedanceやWorld LabsのAtlasといったツールは、1台のスマホやiPhoneで撮影した映像から複数の仮想カメラアングルや空撮風ショットを生成可能にし、AMDはWorld Labsを82億ドルで買収するなど業界の関心も高まっている。",
+        "points": [
+          "単一の前方映像からでも、AIが背後や側面など複数アングルの映像を生成できるが、見えない部分はAIが推測（ハルシネーション）して補完するため、看板の文字が崩れたり、背景の矛盾（人物の増減、厨房の位置の違いなど）が生じることがある。",
+          "追加の参考写真や複数カメラの映像を与えるほど、AIが補完する範囲が減り、より現実に近い映像を生成できる。複数カメラを使えば『マトリックス』のバレットタイムのような演出も、従来の120台規模のカメラ設置なしで再現可能になりつつある。",
+          "最終的な生成には必ず人間が「Generate」ボタンを押す必要があり、AIが人物の動作や存在しない物体を誤って生成するなど、意図しない改変が加わるリスクも残る。"
+        ],
+        "importance": "実写とAI生成が融合した映像が普及すれば、「映像が本物かどうか」ではなく「どこまでが本物か」を問う時代になり、フェイク検出や信頼性の判断がより一層難しくなる可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "published": "2026-12-04T22:52:03+00:00",
+      "rss_summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "summary": {
+        "title_ja": "カリフォルニア州、2027年から人間オペレーター要求権を義務化",
+        "overview": "カリフォルニア州で2027年1月1日から、消費者がAIチャットボットではなく人間の顧客対応担当者と話す権利を保証する新法が施行される。",
+        "background": "AIチャットボットの普及により顧客対応で人間とつながれない不満が広がったことを受け、州議会議員Rick Chavez Zbur氏が法案を作成し、退任前のニューサム知事が9月末に署名した。",
+        "points": [
+          "対象は年間売上5億ドル以上の大企業に限定され、人間への対応要求は15分以内の応対または翌営業日までの予約対応が義務付けられる",
+          "チャットボットが人間であると偽ることを禁止し、AI生成であることを明確かつ分かりやすく開示することも義務化される",
+          "Zbur議員によれば、この法案は超党派・業種を問わず広く支持された「最も人気のある法案」の一つだという"
+        ],
+        "importance": "AI導入が進む顧客サービス業界において、企業の透明性確保と消費者保護のバランスを求める先行事例となり、他州や連邦レベルでの同様規制の議論に影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "published": "2026-12-04T21:12:07+00:00",
+      "rss_summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "summary": {
+        "title_ja": "ファーウェイCEO、上院公聴会で苦しい答弁　中国への半導体密輸問題で矛盾露呈",
+        "overview": "NvidiaのジェンスンCEOが米上院銀行委員会の公聴会に出席し、中国へのチップ密輸をめぐり議員から追及され、従来の説明と矛盾する証言を行った。",
+        "background": "Huang氏はこれまで、輸出規制違反やチップの横流しを示す証拠はないと一貫して主張してきたが、Megaspeed社経由での密輸疑惑や、中国スパイとの関係を疑う報道が浮上していた。",
+        "points": [
+          "冒頭の質問でHuang氏は一転、「自社チップを積んだコンピューターが密輸されていると考える」と認め、従来の否定方針を撤回した",
+          "Megaspeed社への調査は、箱の検査を拒否された一件のみで打ち切られ、関連企業による密輸疑惑は報道で初めて知ったと説明",
+          "下院向け声明にあった「全ての輸出規制を遵守した」という文言を上院証言から削除していたことをWarner議員に指摘され、意味のある変更ではないと釈明"
+        ],
+        "importance": "Warren議員らは虚偽証言であれば輸出管理法・証券詐欺法違反で訴追され得ると警告しており、Nvidiaの対中輸出管理体制や経営トップの責任問題が今後の規制強化・法的措置に直結する可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "published": "2026-12-04T20:37:49+00:00",
+      "rss_summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "summary": {
+        "title_ja": "ロボ兵士開発のFoundation社、共同創業者解雇と未払い給与で崩壊危機",
+        "overview": "ロサンゼルスのヒューマノイドロボット企業Foundation Future Industriesが資金難に陥り、給与未払いが続く中、CEOのSankaet Pathak氏が共同創業者Mike LeBlanc氏を含む5人を解雇、LeBlanc氏はこれに対し不当解雇訴訟を提起した。",
+        "background": "同社はEric Trump氏が戦略顧問兼投資家として関与し、現代戦向けの軍事用ロボットを開発しているとされる注目のスタートアップだったが、CEOが420万ドルの豪邸購入に使った会社融資の返済・文書提出をLeBlanc氏が求めたことが対立の引き金となった。",
+        "points": [
+          "LeBlanc氏は訴訟でPathak氏を「常習的詐欺師」と非難し、融資について投資家を欺いたと主張している",
+          "10月30日と11月30日の2回分の給与支払いが滞り、従業員の健康保険も打ち切られた",
+          "主要投資家Tribe Capitalを率いる共同創業者Arjun Sethi氏も会社を去り、ウクライナでの軍事テスト実績など同社の過去の主張も撤回を迫られていた"
+        ],
+        "importance": "軍事技術分野での誇大宣伝と資金繰り悪化、創業陣の内部対立が同時に露呈したことで、政治的にも注目されるヒューマノイドロボット・軍事スタートアップの信頼性と持続可能性に深刻な疑問が投げかけられている。"
+      }
+    }
+  ]
+}
