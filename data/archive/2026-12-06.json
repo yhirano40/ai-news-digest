@@ -108,6 +108,24 @@
         ],
         "importance": "自動運転で狭い専門特化型AIの限界を経験した業界関係者が、動画学習による汎用世界モデルこそがロボット普及の鍵になると提言しており、今後のロボティクス業界の技術的方向性やデータ市場の成長に大きな影響を与える可能性がある。"
       }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published": "2026-12-05T01:29:08+00:00",
+      "rss_summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "summary": {
+        "title_ja": "NVIDIA、SEC提出書類で経営陣の不備認める　ファン氏疑惑調査継続中",
+        "overview": "Nvidiaは四半期報告書（10-Q）の提出期限を守れず、SECに提出した遅延届出書で、ファン・ジェンスンCEOの元幹部との関係や輸出管理規則違反の可能性を含む調査継続と、財務報告内部統制における「重大な欠陥」を認めた。",
+        "background": "ファン氏は中国へのチップ密輸疑惑のあるシンガポール企業Megaspeedの元幹部との交際を認めて一時辞任したが、後に復職し、12月4日には議会で証言している。同様に、元営業責任者のアジェイ・プリ氏もSuper Micro社の元幹部との交際・結婚を巡り7月に辞任していた。",
+        "points": [
+          "Nvidiaは経営陣が社内規定に従い利害相反の可能性がある交際関係を報告していなかったことを認め、「経営陣が適切な範囲を示せなかった」と自己批判した。",
+          "社内告発窓口「Speak Up Hotline」への通報が適切な担当者にエスカレーションされていなかったことも判明し、台湾での規制対象製品の出荷についても再評価を実施中。",
+          "財務報告の内部統制に「重大な欠陥」があると開示し、投資家に対して従来の統制有効性の結論や監査法人PwCの意見に依拠しないよう警告した。"
+        ],
+        "importance": "半導体業界の巨人であるNvidiaが、経営トップの不適切な関係開示の不備や輸出管理法違反の可能性を自ら認めたことは異例であり、今後提出される10-Qのリスク要因欄には投資家や規制当局が注目する重要な内容が盛り込まれる見通しだ。"
+      }
     }
   ]
 }
