@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-06",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published": "2026-12-05T20:22:40+00:00",
+      "rss_summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "summary": {
+        "title_ja": "OpenAIとAnthropic、暗号脆弱性発見も「直ちに脅威ではない」と声明",
+        "overview": "OpenAIとAnthropicは、両社の研究者が既存のインターネット暗号に弱点を発見したと認めつつ、これは「公衆に対する直ちの脅威ではない」とする共同声明を発表した。",
+        "background": "今週、NSAなど米連邦セキュリティ機関が「超知能（Super Intelligence）」の進歩が既存暗号に「即時かつ広範な脅威」をもたらすものではないとしつつも、業界と政府が協力して耐量子暗号への移行を急ぐ必要があると表明したことを受けたもの。Cloudflare CEOの発言をきっかけにRSAや楕円曲線暗号の脆弱性への懸念が広がり、ビットコインなど暗号資産の売り浴びせも発生していた。",
+        "points": [
+          "発見された弱点は「根底にある数学的性質に起因し、以前から存在していたもの」であり、新たに生まれた脅威ではないと説明",
+          "両社は米政府と緊密に連携し、発見内容へのアクセス制限や最高性能モデルのセキュリティ強化を実施、手法や発見時期の詳細は非公開としている",
+          "Amazon、Apple、Google、Microsoftなど主要テック企業も含めた共同声明で、耐量子暗号への移行加速を支持する姿勢を表明"
+        ],
+        "importance": "AIモデルの進歩が既存の暗号基盤に与える潜在的リスクが現実味を帯びる中、研究の透明性と安全保障のバランスをどう取るかという論点が浮上しており、今後のAI規制や暗号インフラ刷新の議論に影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published": "2026-12-05T18:51:03+00:00",
+      "rss_summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "summary": {
+        "title_ja": "YouTube、完全AI生成楽曲をサブスク収益分配から除外へ",
+        "overview": "YouTubeは、人間の音楽家をAIの影響から保護するための施策として、音楽サブスクリプションの収益分配から「完全にAIで生成された」楽曲を除外すると発表した。ただし、AI生成音楽自体をプラットフォームから削除することはしない。",
+        "background": "この「完全AI」楽曲に限定した線引きは、先月Tidalが同様の楽曲を禁止した際の基準と同じ考え方を踏襲している。一方、広告収益については言及がなく、YouTubeの収益化ポリシーはチャンネルが「オリジナルで本物」であることを求めつつも、AI利用を明確には禁止していない。",
+        "points": [
+          "サブスク収益の分配対象から、AI要素を含む楽曲ではなく完全にAI生成された楽曲のみを除外する方針",
+          "アーティストが自身の声をAIで模倣した楽曲をYouTube上でスキャンし、削除申請できる新ツールを導入",
+          "レコメンデーションでは引き続き「人間が制作した高品質な音楽」を優先する方針を表明"
+        ],
+        "importance": "音楽業界では生成AIによる収益侵食への懸念が強まっており、プラットフォーム側が人間クリエイターの収益を守るための線引きを始めたことは、今後の収益分配ルールやAI規制の方向性に影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "published": "2026-12-05T16:45:11+00:00",
+      "rss_summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "summary": {
+        "title_ja": "NVIDIAフアンCEO、下院証言で「記憶にない」138回",
+        "overview": "NVIDIAのジェンセン・フアンCEOが下院外交委員会での非公開証言で「記憶にない」を138回、「わからない」を122回繰り返していたことが、同委員会公開の証言録で明らかになった。",
+        "background": "証言はシンガポールの半導体企業Megaspeedとの関係や、同社幹部アリス・フアン氏との不倫関係、中国情報機関との接触疑惑を巡って行われ、委員会側は国家安全保障への「意図的な無知」だとフアン氏を批判していた。",
+        "points": [
+          "フアン氏は安全保障クリアランスの保有について「時々です」と答える一方、具体的な等級や時期は「知らない」「記憶にない」と繰り返し答弁した。",
+          "Megaspeedに対する顧客審査について、実際の精査資料を見たか問われても「記憶にない」と回答し、議員から「記憶障害でもあるのか」と皮肉られた。",
+          "アリス・フアン氏との不倫関係は認めたものの、交流時期については一貫して「記憶にない」と答え、「中国の情報工作員だとは思わなかった」と主張した。"
+        ],
+        "importance": "この証言を受け、NVIDIAは規制当局への提出書類を延期し不倫問題や他幹部の行動を調査中であるほか、上院銀行委員会でもフアン氏の信頼性が追及されており、年内の輸出管理法成立を求める圧力が強まっている。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "published": "2026-12-05T22:46:47+00:00",
+      "rss_summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+      "summary": {
+        "title_ja": "ブルックリンのアートスペース、パランティアの忘年会開催で猛反発",
+        "overview": "ニューヨーク・レッドフックの非営利アート施設Pioneer Worksが、データ分析企業パランティアの忘年会に会場を貸し出したことで多数のアーティストから批判を受け、謝罪に追い込まれた。",
+        "background": "パランティアは長年ICE（米移民・関税執行局）と関わりを持つとされる政府・軍需契約企業で、Pioneer Worksや所属アーティストの理念とは相容れない存在と見なされている。多くのスタッフは搬入が始まるまで借り手がパランティアだと知らなかったとされる。",
+        "points": [
+          "DJ Haramら所属アーティストが相次いで抗議し、少なくとも1人の従業員が辞職した",
+          "Finnegan Shannon氏とLaJuné McMillian氏はインスタレーション展示を予定より2週間早く終了させた",
+          "文学芸術祭Press Playは中止に追い込まれ、抗議取材中のHell Gate記者を暴行したとして警備員が逮捕された"
+        ],
+        "importance": "Pioneer Worksは2027年1月15日までに企業向け貸し出しを審査する正式な方針を策定すると表明しており、今後アート団体がスポンサーや貸し手企業の倫理性をどう判断するかという議論に一石を投じる事例となりそうだ。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "published": "2026-12-05T19:49:32+00:00",
+      "rss_summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
+      "summary": {
+        "title_ja": "OpenAIとAnthropic、インターネット暗号化の脆弱性を発見",
+        "overview": "OpenAIとAnthropicは共同声明を発表し、未公開モデルのテスト中にインターネットセキュリティを支える暗号方式に脆弱性があることをそれぞれ独自に発見したと明らかにした。両社は直ちに米政府にこの問題を報告したという。",
+        "background": "両社は、12月2日に米NSA（国家安全保障局）がポスト量子暗号標準への移行加速を推奨した発表の中で言及された「フロンティアAI企業」が自分たちであることを認めた。脆弱性は暗号の基礎となる数学そのものに内在しており、以前から存在していたものだという。",
+        "points": [
+          "発見された脆弱性はNISTのポスト量子暗号標準には影響せず、一般公衆への即時の脅威ではないと両社は説明している",
+          "両社はポスト量子暗号への移行時期を「数年先」から「2027年前半」へと前倒しすると表明し、最先端モデルのセキュリティ強化や商用モデルのガードレール強化も進める",
+          "発見手法については公開しない方針を示している"
+        ],
+        "importance": "NSAは、悪意ある第三者がすでに暗号化データを収集し、将来的な復号による情報漏洩に備えている可能性を指摘しており、AI技術の進歩が既存の暗号基盤そのものを揺るがしかねない新たなセキュリティ課題として注目される。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "published": "2026-12-05T15:00:00+00:00",
+      "rss_summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving [&#8230;]",
+      "summary": {
+        "title_ja": "Odyssey CEOオリバー・キャメロン氏、ロボット訓練の新戦略を語る",
+        "overview": "自動運転企業Cruise出身のオリバー・キャメロン氏が、AWS re:Invent会場で開催されたPodcast「Decoder」の公開収録で、ロボットを制御する「世界モデル」を開発する自身の会社Odysseyについて語った。",
+        "background": "キャメロン氏は自動運転業界での経験から、従来のロボット開発手法は「間違っていた」と考えており、狭い範囲のタスクしか学習できない自動運転システムのような従来型アプローチに代わり、大量の動画データで訓練した世界モデルがより柔軟で汎用的なロボット知能を実現できると主張している。",
+        "points": [
+          "世界モデルは大規模言語モデルがテキストから学ぶように、膨大な動画データから物理世界の一般的理解を獲得し、車・ロボット・ヒューマノイド・ドローンなど任意の物理的形態に適用できる汎用知能を目指す",
+          "収録後、データ業者が動画1時間あたり100ドルという高額レートで学習用動画データを売り込みに来るなど、世界モデル訓練用データ市場が急拡大している実態が明らかになった",
+          "家庭用ロボットの安全性・アライメント問題、計算資源の設置場所、世界のロボット製造の多くが中国に依存する中での地政学的課題など、実用化に向けた複数の技術的・政治的論点が議論された"
+        ],
+        "importance": "自動運転で狭い専門特化型AIの限界を経験した業界関係者が、動画学習による汎用世界モデルこそがロボット普及の鍵になると提言しており、今後のロボティクス業界の技術的方向性やデータ市場の成長に大きな影響を与える可能性がある。"
+      }
+    }
+  ]
+}
