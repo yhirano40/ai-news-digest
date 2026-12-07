@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-07",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "published": "2026-12-06T21:42:49+00:00",
+      "rss_summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "summary": {
+        "title_ja": "バイブコーディングのAnything、1億ドル評価から1年でAIアプリビルダー終了",
+        "overview": "サンフランシスコ発のバイブコーディング・スタートアップAnythingが、1億ドル評価額で資金調達してから1年余りで、AIアプリビルダーの提供を終了すると発表した。アプリ編集機能を12月11日に無効化し、2027年1月4日にホスティングを終了する。",
+        "background": "Anythingは「平易な英語で説明するだけでアプリを作れる」サービスとしてLovableやReplitと競合し、昨年11月にFootworkやBessemer Venture Partnersなどから1100万ドルを調達、立ち上げ2週間で200万ドルの売上ランレートを達成したと発表していた。しかし今年はApple App Storeから2度アプリを削除されるなど摩擦もあり、8月にはAIエージェント構築プラットフォーム「Skydive」へ事業を拡大していた。",
+        "points": [
+          "ユーザーは2027年1月4日のホスティング終了に先立ち、コードやデータベース、資産をZIPで書き出すか、競合のReplitへの移行、ドメインの他社移管を選択でき、2027年3月4日までに対応しないとデータは完全削除される。",
+          "併せてSkydive（AIエージェント構築プラットフォーム）も既存サービスを1月4日に終了し、未使用のプリペイドクレジットを払い戻す方針。",
+          "Anythingは「AIアプリビルダーとしては継続しない」と表明したが、資金的な事情があったかどうかは明らかにしておらず、具体的な今後の方向性も不明。"
+        ],
+        "importance": "Rocket（インドのバイブコーディング企業）の破綻に続き、急成長していたバイブコーディング市場でも淘汰が進んでいることを示す事例であり、AI駆動型開発ツール企業の収益モデルの持続可能性に疑問を投げかけている。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "published": "2026-12-06T21:03:40+00:00",
+      "rss_summary": "This was probably inevitable.",
+      "summary": {
+        "title_ja": "SNL、ジェンセン・ファンCEOの上院公聴会を風刺するコント",
+        "overview": "米コメディ番組「サタデー・ナイト・ライブ（SNL）」が、エヌビディアCEOジェンセン・ファン氏の米上院公聴会をテーマにしたコントを放送した。",
+        "background": "SNLは今季、AI業界の経営者たちへの風刺を強めており、ダリオ・アモデイ氏やイーロン・マスク氏らの物まねコントを過去にも披露してきた。",
+        "points": [
+          "ボーウェン・ヤンがファン氏を演じ、「自分の会社を運営できるのは自分だけだが、その会社がどう機能しているかは分からない」という皮肉な台詞を発した",
+          "人気の元キャストメンバーが復帰し話題に。ウォーレン上院議員役としてケイト・マッキノンがサプライズ登場した",
+          "実際の公聴会自体が既に過剰な内容だったため、コントの風刺は比較的控えめな仕上がりとなった"
+        ],
+        "importance": "AI業界トップの議会証言が大衆文化でパロディ化されるほど注目を集めていることは、AI規制やビッグテック経営者への社会的関心の高まりを象徴している。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "published": "2026-12-06T20:29:22+00:00",
+      "rss_summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "summary": {
+        "title_ja": "米司法長官、Nvidiaに犯罪の証拠なしと発言",
+        "overview": "米司法長官トッド・ブランシュ氏は日曜の報道番組で、Nvidiaが刑事法違反を犯した証拠はなく、同社を「良き企業市民」とみなしていると述べた。",
+        "background": "直前にNvidiaのジェンセン・ファンCEOが上下両院の公聴会に出席し、国家安全保障への「意図的な無視」と批判され、ウォーレン上院議員からは議会での虚偽証言による訴追の可能性まで指摘されていた。",
+        "points": [
+          "ブランシュ氏は公聴会を見た限り、NvidiaもファンCEOも法律を破っていないとの見解を示した",
+          "司法省はサーバーが中国に渡る経路について複数の捜査を実施中で、企業がNvidiaに虚偽説明をしている可能性があるとの立場",
+          "ファン氏が不倫関係を認めたMegaspeed幹部アリス・ファン氏についても「スパイかどうかも分からない」とコメント"
+        ],
+        "importance": "政権トップの司法責任者がNvidia擁護の姿勢を明確にしたことで、対中半導体輸出規制の実効性や議会・司法省間の緊張が今後の焦点となる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "published": "2026-12-06T19:11:59+00:00",
+      "rss_summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+      "summary": {
+        "title_ja": "AppleがAIエージェント向けApp Storeを構築か",
+        "overview": "Bloombergのマーク・ガーマン氏によると、AppleはSiriをエージェント型AIチャットボットへ進化させる計画の一環として、サードパーティ製AIエージェントを組み込んだアプリを提供する新たなApp Storeのような仕組みを検討している。",
+        "background": "これまでSiriと連携するサードパーティ拡張機能がApp Store内に専用セクションを持つ可能性が噂されていたが、今回の報道ではAppleがさらに踏み込み、各アプリに独自のAIエージェントをバンドルする構想が浮上している。",
+        "points": [
+          "AppleはApp Storeの成功モデルを維持しつつ、AI時代に対応した形へアップデートしようとしている",
+          "ガーマン氏はこの手法を『レガシーなソフトウェアアプローチ』と評し、競合に追いつくには不十分と指摘",
+          "具体例としてHomeViewを挙げ、iOS・tvOS・CarPlayを寄せ集めたアプリグリッド型UIにとどまり、本来可能な自律的なAIエージェントによる家庭管理機能（日常的な情報提供やタスクの自動実行）を実現できていないと批判"
+        ],
+        "importance": "AppleがAI統合において従来のアプリ中心モデルに固執すれば、OpenAIやGoogleなど自律型AIエージェントを軸に据える競合に対して技術的な遅れを取る可能性があり、同社の今後のAI戦略の方向性を占う重要な動きといえる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "published": "2026-12-06T16:21:15+00:00",
+      "rss_summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, [&#8230;]",
+      "summary": {
+        "title_ja": "YouTube、完全AI生成音楽を収益化対象から除外へ",
+        "overview": "YouTubeがプラットフォーム上で完全にAI生成された音楽を収益化（サブスク収益分配）の対象から除外すると発表した。同時に、歌声の盗用を検出する新しい類似性検知ツールも導入する。",
+        "background": "TidalやDeezerなど他の音楽ストリーミングサービスがすでにAI生成音楽をロイヤリティ分配対象から外す動きを見せており、音楽業界や消費者の間でAI音楽への反発が強まっていた。",
+        "points": [
+          "YouTubeは完全AI生成トラックをサブスクリプション収益の分配対象から除外する",
+          "既存の映像向け類似性検知ツールを拡張し、アーティストの歌声を模倣するAIを検出・削除申請できる仕組みを導入（アーティストのオプトイン制）",
+          "Universal Music GroupのMichael Nash氏はこの措置を『意味のある一歩』と評価"
+        ],
+        "importance": "大手プラットフォームが相次いでAI生成音楽の収益化を制限することで、AI音楽への業界標準的な対応方針が形成されつつあり、アーティストの権利保護と音楽配信ビジネスのあり方に大きな影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "published": "2026-12-06T17:29:12+00:00",
+      "rss_summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "summary": {
+        "title_ja": "『The Boys』前日譚『Vought Rising』予告編がCCXPブラジルで公開",
+        "overview": "Prime Videoは、人気シリーズ『The Boys』の前日譚となる新作『Vought Rising』の本予告編を、ブラジルのイベント「CCXP」で週末に公開した。",
+        "background": "『The Boys』は本編が今年5月に5シーズンで完結し、その数日後にティザーが公開されていたが、詳細情報は長らく明らかになっていなかった。スピンオフ『Gen V』が2シーズンで打ち切られた中、本作と企画中の『The Boys: Mexico』がフランチャイズを牽引する役割を担う。",
+        "points": [
+          "物語は1950年代のVought社誕生秘話を描き、ソルジャーボーイ（ジェンセン・アクレス）とクララ・ヴォート時代のストームフロント（アヤ・キャッシュ）の暗躍、彼らを追う非力な人間チームの姿を描く猟奇的ミステリー。",
+          "制作総指揮エリック・クリプキによれば、スーパーヒーローたちは当初軍に所属し、後にヴォート・インターナショナルへと発展する民間企業へ移行する設定で、衣装デザインは当時のUSO慰問団パフォーマーから着想を得ている。",
+          "メイソン・ダイ、イーサン・スレーターら続投キャストに加え、キキ・レイン、ブライアン・J・スミスらが新規参加し、ショーランナーのポール・グレロングはすでにシーズン2の構想も練っているという。"
+        ],
+        "importance": "『Gen V』打ち切り後、『The Boys』ユニバースの今後の展開を担う重要作として位置づけられており、本作の成否が同フランチャイズの存続に大きく影響すると見られる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "published": "2026-12-06T12:15:42+00:00",
+      "rss_summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "summary": {
+        "title_ja": "Steam「Next Fest」急遽中止、インディー開発者が窮地に",
+        "overview": "Valveが2026年2月開催予定だったSteam Next Festを突如中止し、審査すべきデモの量に対応できないことを理由に挙げた。これにより多くのインディー開発者が発売計画や資金繰りの見直しを迫られている。",
+        "background": "Next Festはインディーゲームの認知度向上に不可欠なマーケティング機会とされ、多くの小規模スタジオがこのイベントに合わせて発売時期や広告予算を組んでいた。Valveは次回開催を6月とし、デモ審査の効率化ツール導入を約束している。",
+        "points": [
+          "リトアニアの4人スタジオImagination Portは広告費を使い切った直後に中止を知り、資金が底を突き追加雇用スタッフの解雇を検討している",
+          "ソロ開発者やTeam Beauty Cultのような小規模チームは6月まで発売を延期する資金的余裕がなく、倒産の危機に直面",
+          "12人体制のOkomotiveのように、延期可能なスタジオでも長期の発売先送りはチーム存続の資金繰りに直結する"
+        ],
+        "importance": "Next Festは混雑したSteam市場でインディーゲームが注目を集める数少ない手段であり、その急な中止は資金力の乏しい小規模開発チームの存続やゲーム業界全体の多様性に直接的な打撃を与える可能性がある。"
+      }
+    }
+  ]
+}
