@@ -234,6 +234,24 @@
         ],
         "importance": "批評・興行の両面で高評価だった前作の直接の続編であり、ファンの期待が高いアニメ作品の最新映像公開は、シリーズの今後の展開を占う重要な情報源となる。"
       }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "published": "2026-12-07T13:00:00+00:00",
+      "rss_summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "summary": {
+        "title_ja": "QIZセキュリティ、暗号強化で19億円調達のシリーズA",
+        "overview": "イスラエル発のセキュリティ企業QIZ Securityが、Team8主導のシリーズAで1900万ドルを調達し、既存投資家のBessemer Venture PartnersやMerlin Venturesも参加した。これにより昨年7月の1700万ドルのシード資金と合わせ、累計調達額は3600万ドルとなった。",
+        "background": "AIを悪用したサイバー攻撃への懸念が高まる中、NSAが先週、国家安全保障関連組織に対し耐量子暗号システムの導入を「直ちに」加速するよう警告を発し、OpenAIやGoogleなど大手企業もこの動きを支持していた。",
+        "points": [
+          "QIZは「暗号態勢管理プラットフォーム」を提供し、企業が現在使用する暗号方式を評価した上で、連邦推奨の標準規格への移行計画を策定する『暗号部品表』などのサービスを展開する。",
+          "共同創業者のItan Barmes氏（元デロイト量子サイバーレディネス部門責任者）によれば、金融機関や政府機関を含む世界的大企業でも20年以上前から脆弱な旧式暗号を使い続けているケースが多いという。",
+          "資金は地域展開の拡大と、現在約30人の従業員体制の増強に充てられる予定。"
+        ],
+        "importance": "量子コンピューターやAIによる暗号解読リスクが現実味を帯びる中、NSAや大手テック企業の後押しもあり、同社のような暗号監査サービスへの需要が急増しており、今後企業のセキュリティ投資の在り方を左右する可能性がある。"
+      }
     }
   ]
 }
