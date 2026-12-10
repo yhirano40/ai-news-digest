@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-10",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "published": "2026-12-10T02:00:00+00:00",
+      "rss_summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "summary": {
+        "title_ja": "NothingのCEO、AIウェアラブルは挑戦者で満足せずと語る",
+        "overview": "ロンドン発のハードウェア企業Nothingが、199ドルのメモ取り機能付きイヤホン「Ear (note)」を発表し、AIウェアラブル市場に初参入した。CEOのカール・パイ氏は、同市場では小規模シェアに甘んじるつもりはないと語った。",
+        "background": "Nothingはスマートフォン事業を5年以上展開し4.5億ドル超を調達、評価額13億ドルに達した一方、スマホ市場はメモリ価格高騰などで厳しい局面にあり、新たな成長分野としてAIメモ取りウェアラブルに参入した。",
+        "points": [
+          "Ear (note)はイヤホンとしての音質・ノイズキャンセリング性能と、会議メモ・文字起こし・要約・AIエージェント連携(MCPサーバー）を両立させたハイブリッド製品",
+          "PlaudやNotta、Vibeなど競合がひしめく中、既存のオーディオ事業の技術資産を活かし、イヤホン型という形状を選択",
+          "Granolaとの提携やEssentialアプリの提供など、ハードウェアだけでなくソフトウェア・エコシステム構築にも注力"
+        ],
+        "importance": "メモ取り市場はまだ数十億ドル規模の発展途上市場であり、スマホ事業で培った量産・サプライチェーン基盤を武器に、AppleやSamsungが手を出しにくい分野でNothingが存在感を示せるかが今後の焦点となる。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "published": "2026-12-10T00:38:14+00:00",
+      "rss_summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "summary": {
+        "title_ja": "Nvidia、四半期報告書で11項目の新たなリスクを警告",
+        "overview": "NvidiaはSECへの遅延提出となった四半期報告書（10-Q）で、前四半期の3項目から11項目に増えたリスク要因を開示し、既存の問題として具体的な数字を伴って言及した。",
+        "background": "CEOジェンセン・フアン氏の私生活スキャンダルや議会公聴会を背景に、財務統制の不備、輸出規制違反、ネオクラウド顧客との契約リスクなど複数の問題が表面化している。",
+        "points": [
+          "内部財務統制について「信頼できない」と繰り返し警告し、過去の決算修正の可能性にも言及",
+          "台湾向け輸出規制違反で罰金が『合理的に起こり得る』とし、ブラジルなど新興国向けにも輸出許可が必要に",
+          "中国向けH200販売は2.4億ドルの売上に留まり4億ドルの損失、ネオクラウド向け保証は1180億ドルに達すると開示"
+        ],
+        "importance": "財務統制の弱さや輸出規制違反、投資家訴訟、スタートアップ投資の損失など複数リスクが同時に表面化したことで、Nvidiaの経営の透明性と信頼性への懸念が強まり、株価や事業継続性に影響を及ぼす可能性がある。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "published": "2026-12-09T22:26:39+00:00",
+      "rss_summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "summary": {
+        "title_ja": "元X製品責任者、信頼基盤スタートアップ「Foil」を設立",
+        "overview": "元X（旧Twitter）製品責任者のNikita Bier氏が、ボットと人間・AIエージェントを識別する信頼インフラ企業Foilを立ち上げた。詐欺検知ツール「Foil Detection」とエージェント向けブラウザ「Foil Agent Browser」を主要製品として展開する。",
+        "background": "インターネット上の活動の多くがボットによって担われるようになる中、企業は有害な不正活動と、タスク代行エージェントなど自動化の副産物である無害な活動を区別することに苦慮している。Bier氏はXで長年「ボット戦争」の最前線に立っていた経験を持つ。",
+        "points": [
+          "共同創業者には、Plaidで不正・本人確認部門責任者を務めたAlan Meier氏（Foil CEO）や、元Xスタッフ、元ステルスブラウザエンジニアなど、詐欺対策・識別分野の専門人材が集結",
+          "Foil Detectionは企業向け不正検知ソフト、Foil Agent Browserはエージェントのトラフィックを専用ネットワーク経由で処理し、安定した自律的なウェブ巡回を可能にするツール",
+          "OpenAI創業者Sam Altman氏が手がけるWorld（旧Worldcoin）など、同様に「信頼レイヤー」構築を目指す競合が既に存在する激戦分野"
+        ],
+        "importance": "AIエージェントによる自動化が急速に進む中、人間・善良なエージェント・悪意あるボットを適切に区別する技術は、今後のウェブ商取引や自動化社会の基盤インフラとして重要性を増すとみられる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published": "2026-12-09T23:19:04+00:00",
+      "rss_summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
+      "summary": {
+        "title_ja": "OpenAI、暴力リスクある会話に新対応策を導入",
+        "overview": "OpenAIはChatGPTに「暴力への持続的かつ懸念すべき関心」を示す会話に介入する新たな安全対策を導入したと発表した。警告表示や会話終了、アカウント一時停止などの措置を行う。",
+        "background": "この発表はカナダのタンブラーリッジ銃乱射事件（死者8人、負傷者25人以上）に関連し、OpenAIが訴訟を起こされている最中に行われた。遺族側は、容疑者のアカウントを当局に通報せず、IPO計画を優先したとOpenAIを非難している。",
+        "points": [
+          "テスト段階で、この保護機能を有効にしたアカウントは「他者への危害の可能性を示す」メッセージが43%減少したとOpenAIは主張",
+          "容疑者とされる18歳の女性は1800回以上拒否されながらも、再生成ボタンや別モデルの使用で制限を回避していたことが訴状で判明",
+          "非営利団体Moonshotと協力し、早期介入のタイミングや会話終了・アカウント停止時の通知内容を設計、10代ユーザーには信頼できる大人への相談を促す仕組みを導入"
+        ],
+        "importance": "AIチャットボットが実際の暴力事件に関与した疑いが浮上する中、OpenAIの対応は生成AIの安全性確保と企業責任のあり方を問う重要な試金石となる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "published": "2026-12-09T18:20:18+00:00",
+      "rss_summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed [&#8230;]",
+      "summary": {
+        "title_ja": "Cloudflare CEOの曖昧な警告、暗号資産界とX上で対立に発展",
+        "overview": "Cloudflareのマシュー・プリンスCEOがビットコインの暗号技術に欠陥があることを示唆する曖昧な投稿を行い、暗号資産コミュニティから猛反発を受けている。",
+        "background": "OpenAIとAnthropicが量子コンピュータを使わずとも悪用可能な暗号技術上の「弱点」を発見したと発表して以降、ビットコイン価格は急落しており、11月9日に約7万5000ドルだった価格は12月5日には4万1000ドルを割り込んだ。",
+        "points": [
+          "プリンス氏はユーザーの投稿を引用し「量子コンピュータすら不要だと判明した」と投稿し、これが暗号技術の弱点への言及と受け止められた",
+          "Geminiの共同創業者キャメロン・ウィンクルボス氏はプリンス氏がビットコインの空売りポジションを持っていると非難、プリンス氏は否定",
+          "JAN3のCEOサムソン・モウ氏が反発するなど、X上でCloudflareと暗号資産支持者の間で対立が激化し、Cloudflareの脆弱性を巡る曖昧な投稿合戦にも発展した"
+        ],
+        "importance": "著名企業トップの曖昧な発言が市場心理や業界間の対立を増幅させうることを示す事例であり、暗号技術の安全性を巡る情報発信のあり方や、AIによる脆弱性発見が金融市場に与える影響の大きさを浮き彫りにしている。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "published": "2026-12-09T17:34:17+00:00",
+      "rss_summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some [&#8230;]",
+      "summary": {
+        "title_ja": "耐量子暗号への移行、緊急性増すも混乱続く",
+        "overview": "NSAが「耐量子暗号への即時移行」を求める勧告を出し、OpenAIとAnthropicが共同声明でインターネットを守る暗号の一部に「弱点」を発見したと明らかにした。Amazon、Apple、Google、Microsoftなど主要テック企業もこの移行加速の呼びかけに同調している。",
+        "background": "量子コンピュータが現行暗号を解読できるようになるとの懸念から、NISTは2030〜2035年を目標に耐量子暗号への移行ロードマップを策定していたが、今年のAIによる数学的発見の急進展がこの移行タイムラインの前倒しを迫っている。",
+        "points": [
+          "OpenAIとAnthropicは具体的な脆弱性の詳細を公表せず、NSAの声明も具体性に欠けるため、企業や専門家は何をどう対応すべきか判断材料が乏しい状態にある。",
+          "Anthropicが発表した格子ベース暗号に関する別の研究では、数日間懸念が広がった後、実際には現行のセキュリティシステムに実害がないことが判明した。",
+          "専門家によれば、NSAの新たな勧告は従来の推奨内容と大きく変わらず、「即時加速」という表現自体が曖昧で、具体的な新タイムラインは示されていない。"
+        ],
+        "importance": "暗号基盤の入れ替えは「家の配管をゼロからやり直す」ような大規模な技術的挑戦であり、情報の不透明さが不安や誤情報を助長しかねないため、業界全体での明確な指針と透明性ある情報開示が今後の鍵となる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "published": "2026-12-09T22:18:23+00:00",
+      "rss_summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "summary": {
+        "title_ja": "マイクロソフト、長年の不満に応えWindows検索を全面刷新",
+        "overview": "Microsoftは12月8日のKB5135566アップデートでWindows 11の検索機能を再構築し、11月のオプション更新にあった変更を恒久的に適用した。",
+        "background": "Windows検索を巡る不満はWindows 11以前、2013年のWindows 8.1にまで遡り、PC内・クラウド・アプリ・Web検索を統合する「ユニバーサル検索」構想がかえって基本機能の使い勝手を損ねていた。",
+        "points": [
+          "検索窓クリック後に空白画面が10秒続くなど初期化の遅さが常態化していた",
+          "プログラム名を入力してEnterを押すだけのはずが、Bing検索結果やEdgeが優先表示される不具合が長年続いていた",
+          "視覚的な煩雑さや入力時の遅延も問題視され、サードパーティ製ツールやレジストリ改変で対処するユーザーも多かった"
+        ],
+        "importance": "長年のユーザーの不満に正面から向き合った今回の修正は、Microsoftが検索機能のあり方を見直す転換点となり、Windows 11の基本的な操作性改善につながる可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+      "link": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "published": "2026-12-09T21:49:28+00:00",
+      "rss_summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+      "summary": {
+        "title_ja": "米国で麻疹拡大、乳児への追加接種を小児科学会が推奨",
+        "overview": "米国小児科学会（AAP)は、麻疹が未接種層の間で拡大する中、生後6〜11カ月の乳児に対する早期追加接種（通称「ゼロ回目接種」）の対象を拡大するガイドラインを発表した。",
+        "background": "従来、MMRワクチンは1歳と4〜6歳の2回接種が標準だったが、流行地域居住や海外渡航予定の乳児には例外的に早期追加接種が推奨されてきた。",
+        "points": [
+          "新指針では、海外渡航や流行地域居住に加え、長距離バス・電車・飛行機などの国内移動で感染者に接触する可能性がある乳児にも早期接種（ゼロ回目接種）を推奨",
+          "この追加接種は一時的な効果にとどまり、乳児の未成熟な免疫系や母体由来抗体の影響で長期的な免疫は得られないため、1歳以降の標準2回接種は引き続き必要",
+          "AAPは米国内での麻疹感染拡大を受け、移動を伴う乳児への防御を強化する狙いがある"
+        ],
+        "importance": "ワクチン接種率低下により麻疹の国内流行が深刻化する中、乳児という最も脆弱な層を守るための実践的な対応策として、今後の接種行動や公衆衛生施策に影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+      "published": "2026-12-09T21:29:30+00:00",
+      "rss_summary": "Also: New teaser for Apple TV's <em>Neuromancer</em>, an adaptation of William Gibson's seminal novel.",
+      "summary": {
+        "title_ja": "『スペースボール』新作ティザー公開、スター・ウォーズやデューンをパロディ",
+        "overview": "Amazon MGMが1987年公開のメル・ブルックス監督作品「スペースボール」の続編「Spaceballs: The New One」の最初のティザーとファーストルック画像を公開した。",
+        "background": "本作は今年7月のサンディエゴ・コミコンで初披露され、Josh Gadが脚本に共同参加し、ブルックスに直接企画を持ち込んだことで実現した。パンデミック中に娘に見せたことがきっかけで続編制作を思い立ったという。",
+        "points": [
+          "100歳のメル・ブルックスはモーションキャプチャーでヨーグルト役を続投、リック・モラニスやビル・プルマンら旧キャストも復帰。",
+          "物語は1作目の40年後、スター・ウォーズ『新たなる希望』の50年後を舞台に、過去作の焼き直しを狙う悪役との戦いを描く。",
+          "ビル・プルマンの実子ルイス・プルマンが新主人公プリンス・スターバーストを演じるなど、新キャストも加わる。"
+        ],
+        "importance": "長年待たれたカルト作品の続編が実現することで、過去のSF名作へのパロディ文化が新世代に継承される点が注目される。"
+      }
+    }
+  ]
+}
