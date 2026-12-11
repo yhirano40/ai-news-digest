@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "published": "2026-12-11T07:41:20+00:00",
+      "rss_summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "summary": {
+        "title_ja": "AIエージェントInstinct、WhatsApp締め出し前に独自アプリ展開",
+        "overview": "AIスタートアップInstinctは、自社のパーソナルAIエージェントが12月14日にWhatsAppから削除されることを受け、独自のAndroidアプリとiOSテスト版アプリをリリースし、米国でRCS対応も開始した。",
+        "background": "Meta傘下のWhatsAppは昨年10月にサードパーティ製AIチャットボットを禁止する方針を発表し今年施行。欧州やブラジル、トルコなど規制当局が介入した一部地域を除き、他社のAIエージェントが締め出される動きが広がっている。",
+        "points": [
+          "InstinctはWhatsApp削除に備え、Android/iOSアプリに加え、米国でRCS（リッチ通信サービス）対応を開始し、Telegram・Signalでも引き続き利用可能とした。",
+          "Twin（CEO Hugo Mercier）など他のAIエージェント企業も同様にWhatsAppからの削除を通告されており、昨年にはPoke（現Cognition傘下）も同様の問題に直面した。",
+          "一方Metaは自社エージェント「Muse」を欧州・ブラジル・韓国・湾岸諸国などに展開済みで、ダウンロード数3500万件超、DAU690万人に成長している。",
+          "英国の競争・市場庁（CMA）は今週、MetaがWhatsApp上で他社エージェントをブロックする行為について反競争的として調査を開始した。"
+        ],
+        "importance": "Google・OpenAI・Meta・Anthropicが自社エージェントを強化する中、プラットフォームを握るMetaの締め出し行為は独占禁止規制の焦点となりつつあり、AIエージェント市場の競争環境や規制当局の対応が今後の業界構造を左右する可能性がある。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "published": "2026-12-11T00:55:42+00:00",
+      "rss_summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "summary": {
+        "title_ja": "Nvidia株、ファン氏復帰による上昇分を完全に失う",
+        "overview": "NvidiaのCEOにジェンセン・ファン氏が復帰した際に約1兆ドル増加した株価上昇分が、わずか3週間足らずで完全に消失した。木曜の終値は125.57ドルで前日比5.5%安となり、ファン氏復帰前の水準とほぼ同じまで下落した。",
+        "background": "トランプ大統領の働きかけでファン氏が11月23日にCEOに復帰し、市場はこれを好感して株価が急騰していたが、投資家は以前からAI関連株への不安を抱えていた。",
+        "points": [
+          "水曜日の開示資料で、輸出規制に関連する多額の罰金の可能性など新たなリスクが明らかになった",
+          "AI計算能力を貸し出す「ネオクラウド」提携企業の資金調達難が表面化し、Nscaleは西バージニア州の大型データセンター計画を資金調達の目処が立つまで一時停止すると発表",
+          "議会によるNvidiaへの調査・追及もこれから本格化する見通し"
+        ],
+        "importance": "CEO交代という「即効薬」的な対応では根本的な問題解決に至らず、AI投資への市場の過熱感や規制リスクが改めて浮き彫りになった形で、今後のAI関連株全体の評価にも影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "published": "2026-12-10T21:20:03+00:00",
+      "rss_summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "summary": {
+        "title_ja": "Nvidia、チップ流用阻止へ新方針 フアンCEOが議会で説明",
+        "overview": "Nvidiaのジェンセン・フアンCEOが下院情報委員会の非公開聴取で、AIチップの中国流用を防ぐため「エンドツーエンド・コンプライアンス」事業モデルを導入すると表明した。",
+        "background": "フアン氏の不倫相手で中国スパイ疑惑のあるアリス・フアン氏が幹部を務めるシンガポール企業Megaspeedを通じて、輸出規制対象のBlackwellチップが上海のデータセンターに流出した疑惑が浮上していた。",
+        "points": [
+          "Nvidiaはクラウド事業者に個別部品ではなく完全なコンピューターシステムを供給し、使用中も所有権を保持する方針に転換する",
+          "クラウド事業者は全エンドユーザーをNvidiaに開示し、必要に応じて米商務省のライセンス取得を義務付けられる",
+          "非米系ネオクラウド顧客には、GPU稼働を追跡するオープンソース監視ソフト「Fleet」の利用を義務化し、物理的な検査も実施する"
+        ],
+        "importance": "フアン氏は自身の不倫関係や端末管理の不備を認めつつもチップ流用への関与を否定しており、来年1月にも再度の議会証言が予定されるなど、米中間の輸出管理とNvidiaの経営責任を巡る追及は今後も続く見通し。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "published": "2026-12-11T09:07:13+00:00",
+      "rss_summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. [&#8230;]",
+      "summary": {
+        "title_ja": "批判受けChamberlain、データ所有権放棄を発表",
+        "overview": "ガレージドア開閉機大手Chamberlainは、1月6日発効予定のMyQ利用規約を改訂し、ユーザーの映像データをAI訓練に使う際はオプトイン制とし、データ所有権はユーザーに帰属することを明記した。",
+        "background": "当初の規約案では、CamberlainがユーザーのコンテンツをAI訓練を含め永久的かつ譲渡可能な形で自由に利用できる「永続的で取り消し不能、再許諾・譲渡自由」な権利を自社に与える内容となっており、ユーザーの家庭内映像を他社に売却できるかのような印象を与え、批判を招いていた。",
+        "points": [
+          "新規約では「非独占的でロイヤリティフリー」な権利に変更され、映像AI処理機能（ビデオ検索、イベント説明など）はいつでもオプトアウト可能と明記された",
+          "一方で、映像を伴わない異常検知（Anomaly Detection）など他のAI機能に関する言及が規約から消えており、これらが引き続きユーザーの同意なしにデータを利用するか不明",
+          "Home AssistantなどサードパーティのスマートホームシステムとMyQ製品を連携させる「自動化メカニズム」の禁止条項は変更されておらず、相互運用性の制限は維持されている"
+        ],
+        "importance": "IoTデバイスメーカーが収集する家庭内データの所有権・利用範囲を巡る消費者の警戒が高まる中、企業側が世論の圧力で規約を修正した事例であり、今後のスマートホーム業界全体のプライバシーポリシーのあり方に影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "published": "2026-12-10T21:59:56+00:00",
+      "rss_summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
+      "summary": {
+        "title_ja": "HomeView初の大型更新、ChatGPTなど外部AIと対話可能に",
+        "overview": "AppleはスマートディスプレイHomeView向けの初の大型アップデート「HomeView Software Version 27.3」を公開し、ChatGPT、Gemini、Claudeなどサードパーティ製AIチャットボットとの対話が可能になった。",
+        "background": "HomeViewは発売されたばかりのスマートディスプレイで、今回の27.3が最初の大型ソフトウェア更新となる。9to5Macが最初に報じた。",
+        "points": [
+          "iOS 27.3以降を搭載したiPhoneと連携すると、対応するサードパーティの音声対話アプリが自動的にHomeView上に表示され、タップして会話を開始できる",
+          "ホーム画面にSiri専用アイコンが新設され、Appleの音声アシスタントとの対話にも素早くアクセス可能に",
+          "ガレージドアなど安全性の高いスマートホーム機器をSiriで開錠・操作できなかった不具合を修正し、集中・リラックス用の環境音とビジュアルを再生する新アプリ「Soundscapes」も追加された"
+        ],
+        "importance": "自社のSiriだけでなく競合のAIアシスタントも統合することで、HomeViewをより実用的なスマートホームハブへと進化させ、ユーザーの利便性向上と製品競争力の強化につながる可能性がある。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "published": "2026-12-10T21:28:16+00:00",
+      "rss_summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [&#8230;]",
+      "summary": {
+        "title_ja": "Nvidia、チップ密輸対策でAIクラウドシステムの所有権を保持へ",
+        "overview": "Nvidiaのジェンセン・フアンCEOが米下院情報委員会の非公開公聴会で、チップ密輸への対応として、地域クラウド事業者に供給するコンピューターシステムの所有権を同社が保持し続ける新たなコンプライアンス方針を採用すると表明した。",
+        "background": "フアン氏は従業員2名との不倫問題とMegaspeedの元幹部で中国スパイ疑惑のあるアリス・フアン氏との関係により一時辞任し、復帰後に連邦検察がMegaspeedをNvidia製AIチップの中国への不正流出スキームと関連付けたと発表していた。",
+        "points": [
+          "Nvidiaは地域クラウド事業者に供給する統合コンピューターシステムの所有権を使用期間全体にわたり保持し、システムの所在地と利用者を把握できる体制を構築する",
+          "定期的な物理検査やGPUの識別・位置確認を行う「Fleet Intelligence」を導入し、クラウド事業者には最終利用者の開示と米商務省のライセンス取得を義務付ける",
+          "最新世代チップ「Vera Rubin」は、この新フレームワークの下でのみ地域クラウド事業者に提供する方針"
+        ],
+        "importance": "この新方針が導入されていればMegaspeedを巡る流出疑惑にも対応できたとフアン氏は主張しており、米中間の先端半導体を巡る安全保障上の懸念に対し、企業側が自主的な監視強化で応じる動きとして今後の輸出管理政策にも影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "published": "2026-12-10T22:31:22+00:00",
+      "rss_summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "summary": {
+        "title_ja": "NIH長官、ハバナ症候群研究に不正操作と不正行為があったと表明",
+        "overview": "NIH（米国立衛生研究所）現director のJay Bhattacharya氏は、「ハバナ症候群」に関する連邦研究が米情報当局の一部によって操作され、症例への疑念を煽り重症度を軽視させるものだったと明らかにした。",
+        "background": "ハバナ症候群（異常健康事象、AHI）は2016年にキューバ・ハバナ駐在の米外交官らに最初に報告され、めまいや頭痛、耳鳴り、記憶・発話障害などの症状を伴う脳損傷とされる。ペンシルベニア大学の研究チームは2018〜2019年の調査で、被害者の脳構造・機能に健常者との違いがあると報告していた。",
+        "points": [
+          "トランプ政権下でNIHが2018〜2022年に81件のAHI症例を独自調査し、2024年に「脳構造・機能に有意差なし」とする結果を発表していた",
+          "Bhattacharya氏はこの結論を「NIH史上最も暗い瞬間の一つ」と呼び、被害者への謝罪を表明",
+          "NIH外部の研究者による新たな調査を開始すると発表し、従来の研究結果の信頼性に疑問を投げかけた"
+        ],
+        "importance": "情報機関が科学研究に介入し結果を操作していたとすれば、政府機関の研究倫理や国民への説明責任に重大な疑念を生じさせ、被害を受けた外交官・政府職員への補償や今後の調査方針にも影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "published": "2026-12-10T19:48:22+00:00",
+      "rss_summary": "Panos Panay hints at smart glasses and various form factors.",
+      "summary": {
+        "title_ja": "アマゾン、2027年にモバイルAIガジェット投入へ Panay氏表明",
+        "overview": "アマゾンのデバイス・サービス部門責任者Panos Panay氏は、ブルームバーグのポッドキャストで、2027年に向けてモバイル向けAIガジェットへの進出を「確実に」進めると明言した。",
+        "background": "アマゾンはAlexaの収益化を急いでおり、生成AI対応の有料版「Alexa+」をEchoデバイス中心に展開してきたが、今後は家庭用デバイスの枠を超えた拡大を目指している。",
+        "points": [
+          "Panay氏はスマートフォンへの言及は避けたものの、今年5月には「スマホは目的ではない」と述べていた経緯がある",
+          "一方でスマートグラスには前向きな姿勢を示し、「グラスという形状が好きだ」と発言。2023年の第3世代Echo Frames以来の新展開が期待される",
+          "現在のAlexa+は家庭利用に特化しているが、今後3年でメール理解やプロアクティブな情報提供など、モバイル向けのエージェント機能を強化していく方針"
+        ],
+        "importance": "競合のAIアシスタントがより高度なエージェント機能を備える中、アマゾンが家庭用音声アシスタントからモバイル・ウェアラブル領域へ事業を広げることは、Alexa+の収益化戦略とAI競争における重要な転換点となる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "link": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "published": "2026-12-10T19:06:48+00:00",
+      "rss_summary": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+      "summary": {
+        "title_ja": "ポリマーケット、ユタ州を提訴 賭博禁止は言論の自由侵害と主張",
+        "overview": "予測市場運営企業ポリマーケットは、ユタ州の賭博禁止法の執行が憲法修正第1条の言論の自由を侵害するとして、同州を提訴した。",
+        "background": "ユタ州は賭博を全面禁止しており、同様の予測市場企業カルシを民事・刑事訴訟で州内撤退に追い込んでいた。ポリマーケットも同様の取り締まりを懸念し、既に選挙・文化・スポーツ関連の契約をユタ州内でジオフェンス（地理的制限）していた。",
+        "points": [
+          "ポリマーケット法務・政府渉外担当副社長ライアン・バーシュ氏は、本訴訟が州の予測市場禁止に対する「初の憲法修正第1条による異議申し立て」だと説明",
+          "訴訟はカルシの件と同じユタ州連邦地裁に提訴されたが、担当判事は異なる",
+          "ポリマーケットは、提供する契約は賭博ではなく州の賭博法の規制対象外となる「スワップ」であり、選挙や政府の動向に関する真実の情報創出を保護すべきだと主張"
+        ],
+        "importance": "これまでスポーツ賭博と連邦法優先の問題が中心だった予測市場を巡る法廷闘争が、言論の自由という新たな争点に発展する可能性があり、今後の州レベルでの規制の行方に大きな影響を与える可能性がある。"
+      }
+    }
+  ]
+}
