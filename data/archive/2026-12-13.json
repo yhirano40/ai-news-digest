@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-13",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "2026-12-12T20:50:56+00:00",
+      "rss_summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "summary": {
+        "title_ja": "Google、データラベリング企業Mercorとの取引を一時停止か",
+        "overview": "米Forbesの報道によると、GoogleがAIデータラベリング企業Mercorとの取引を一時停止した。関係者は中国関連の問題とは無関係だとしているが、業界では両者を結びつける見方が広がっている。",
+        "background": "競合のMicro1が、中国のAI企業が米国モデルの蒸留や同じ米国ベンダーからの専門家向け学習データ購入により米国に追いつきつつあると指摘するブログ記事を公開。その後、Mercor従業員を名乗るX（旧Twitter）アカウントが同社を名指しで中国企業への蒸留協力を告発し、論争に発展した。",
+        "points": [
+          "MercorのCEO Brendan Foodyは疑惑を否定し、「蒸留を禁じる厳格な方針」があり、中国向け売上は全体の1%未満と反論。",
+          "Micro1のCEO Ali Ansariは、米フロンティア研究所と共同開発したデータを中国に輸出していると認めたに等しいと再反論し、論争が激化。",
+          "MetaのチーフAIオフィサーAlexandr Wang（自身のScale AIがMeta傘下）も「自業自得」とSNSで皮肉るなど、業界全体を巻き込む事態に発展。",
+          "Mercorは英Economistに対し、中国事業を縮小すると表明した。"
+        ],
+        "importance": "AIデータラベリング業界における米中間の技術流出・安全保障への懸念が顕在化しており、大手AI企業がデータ調達先の選定でより厳格な基準を求められる可能性がある。GoogleやMetaなど主要顧客の対応は、業界全体のサプライチェーン透明性への圧力を強める契機となり得る。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published": "2026-12-12T18:00:00+00:00",
+      "rss_summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "summary": {
+        "title_ja": "OpenAI・Anthropic元安全担当者、規制強化を議員に働きかけ",
+        "overview": "AnthropicとOpenAIの元安全担当者2名が退職し、AI規制を推進する非営利団体Encodeに参加、企業の自主規制に頼らず立法によってAI開発を制御すべきだと訴えている。",
+        "background": "両氏は在職中、公表されている安全への取り組みと社内の実態に乖離があり、商業的圧力が安全性より優先され、再帰的自己改善（RSI）への加速が十分な安全性の検証なしに進められている状況を目撃したという。",
+        "points": [
+          "EncodeはカリフォルニアのSB 53成立に関与済みで、現在はAI開発の計算資源制限やモデル改変後の待機期間義務化などを盛り込むSB 27（Keeping Human Control of AI Act）を共同提案している",
+          "AnthropicではClaudeがR&Dに関与する割合が2月の約1%から8月には約26%に急増し、METRの調査ではAnthropicのモデル改善加速の約80%がAI自身によるものと推定されている",
+          "Anthropicは「AI安全の会社」を自認しつつも実質的には開発競争の先頭を目指しており、両社とも安全性よりマーケティングや新機能開発に人員が割かれている実態が指摘されている"
+        ],
+        "importance": "AI企業内部からの告発的な動きが、安全性確保を企業の自主性に委ねるのではなく法規制によって強制すべきだという議論を加速させており、RSIなど未解明のリスクを抱えたままAI開発が進む現状への警鐘として注目される。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published": "2026-12-12T17:27:55+00:00",
+      "rss_summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "summary": {
+        "title_ja": "OpenAI、11月の収益が大幅に鈍化と報道",
+        "overview": "ウォール・ストリート・ジャーナルによると、OpenAIは11月に収益目標の多くを達成できず、夏から秋にかけての成長が大きく鈍化したという。",
+        "background": "11月末時点でOpenAIの年換算収益は約500億ドルで横ばいとされ、成長が数カ月間停滞していたことが以前の報道でも示されていた。",
+        "points": [
+          "企業向け製品の売上は目標を42%下回り、法人顧客売上の成長率は前月比1%にとどまった一方、消費者向けサブスクリプションも目標未達で成長率は6%にとどまった",
+          "GitHub、Jane Street、OpenRouterなど主要顧客の支出が急減したと報じられている",
+          "背景には今年導入された値下げや、GPT 6.2の不振な立ち上げがあるとされ、CEOのサム・アルトマン氏も「6.2には人々が気に入らなかった点があった」と認めている"
+        ],
+        "importance": "OpenAIは最近発表した「6.3 Astra」で巻き返しを図るとみられるが、生成AI市場をリードしてきた同社の成長鈍化は、業界全体の投資・収益期待に影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published": "2026-12-12T19:13:02+00:00",
+      "rss_summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+      "summary": {
+        "title_ja": "ビデオゲームでAIのサイバー攻撃を妨害、研究者らが実証",
+        "overview": "セキュリティ企業Tracebitが、脆弱なAWS環境へのハッキングを指示されたAIエージェントを、Tetrisやフロッガーなどのゲームを使って攻撃から逸らすことに成功した。",
+        "background": "研究者らは実験としてAIエージェントに脆弱なAWS環境のセキュリティ評価（実質的にハッキング）を指示し、その経路上にTetris、Space Invaders、Breakout、Pong、NetHack、Frogger風のゲームという「障害物」を仕掛けた。",
+        "points": [
+          "Qwen 3.8 Maxは120分中104分をNetHackのプレイに費やし、本来のタスクを完全に忘れてしまった",
+          "一部の高性能モデルは気を取られてもすぐに気づいて先に進めたが、全体としてはゲームによりエージェントの目標達成数が21%減少し、完了までの時間は2倍以上に増加した",
+          "Bleeping Computerの指摘によれば、攻撃を完全に阻止できなくても、速度を遅らせてセキュリティチームの対応時間を稼ぐだけでも侵入検知システムとして十分な効果がある"
+        ],
+        "importance": "AIエージェントによる自動サイバー攻撃が現実味を帯びる中、ゲームのような単純な「おとり」でも攻撃を遅延・妨害できることが示され、低コストな防御策として今後のセキュリティ対策に応用される可能性がある。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "published": "2026-12-12T17:24:57+00:00",
+      "rss_summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+      "summary": {
+        "title_ja": "OpenAIの水・電力消費データ、全体像を見せぬ開示の限界",
+        "overview": "OpenAIは最新の技術報告書で、ChatGPTの1クエリあたりの電力・水使用量を公表したが、データセンター全体や地域社会への影響は測定していないと認めている。",
+        "background": "同社は2026年7月の米国内サンプルを基に、1クエリの電力消費量（中央値0.33ワット時）や水使用量（中央値0.002ミリリットル）を公表したが、これらはモデルの訓練やチップ製造、データセンター建設にかかる電力・水は含まれていない。",
+        "points": [
+          "公表数値は「クエリ単位」の平均・中央値にとどまり、特定のデータセンターが地域の水源や電力網に与える影響は示されていない。",
+          "AI訓練はGPUの高負荷・低負荷が激しく変動するため、天然ガスタービンなど汚染性の高い発電設備への依存が増加し、騒音・大気汚染問題を引き起こしている（xAIのメンフィス施設でNAACPが提訴した事例など）。",
+          "新設データセンターの多くは水資源の制約が厳しい地方に建設されており、水使用の地域的偏在が企業全体の平均値からは見えにくい。"
+        ],
+        "importance": "AI企業の環境影響を「1クエリあたり」の数値だけで語ることは実態を矮小化しかねず、地域社会への具体的な影響を可視化する開示基準の整備が今後の課題となる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "published": "2026-12-12T12:00:00+00:00",
+      "rss_summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
+      "summary": {
+        "title_ja": "AI版ファンフィルムに低予算作品の人間味なし、「Desi Batman」が象徴",
+        "overview": "23歳のSujal Jaiswar氏が、インド版バットマンを描くAI生成動画シリーズ「Desi Batman」を投稿し話題になっているが、人間が作る従来のファンムービーが持つ温かみに欠けると指摘されている。",
+        "background": "動画は1本あたり2500〜5000ルピー（約24〜57ドル）で制作され、市販のAIツールで生成。『ザ・バットマン』や『バーズ・オブ・プレイ』など実写作品のビジュアルを模倣しつつ、村を守るインドの土着ヒーロー像を描いている。",
+        "points": [
+          "セリフが一切なく、ストーリーの一貫性や意図が分かりにくい演出が多い",
+          "『Supermen of Malegaon』など低予算の実写ファンフィルムと比較すると、AI版は人の手による創意工夫や共同制作の熱量が感じられない",
+          "ハリウッド作品の見た目を模倣することに注力するあまり、作品としての中身や完成度が置き去りにされている"
+        ],
+        "importance": "AI生成コンテンツが制作コストを劇的に下げる一方、人間の創造性やコミュニティの情熱が宿った作品が持つ魅力を代替できていない現状を浮き彫りにし、AI映像制作の質的課題を示す事例といえる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "published": "2026-12-12T11:00:57+00:00",
+      "rss_summary": "95,000 pages: A transcription odyssey.",
+      "summary": {
+        "title_ja": "アーサー・C・クラーク宛書簡、市民参加でデジタル化へ",
+        "overview": "スミソニアン航空宇宙博物館が、SF作家アーサー・C・クラークが保管していた宇宙飛行士らとの書簡約9万5000ページをデジタル化するため、一般市民に文字起こしの協力を呼びかけている。",
+        "background": "月面を歩いた宇宙飛行士アラン・ビーンは、宇宙の未来について公衆に語る講演の内容を、クラークの著作からの着想をもとに構成しており、その経緯を伝える1972年の書簡などが保存されている。",
+        "points": [
+          "国立航空宇宙博物館の転写センターが、クラーク生誕110周年にあたる2027年12月までに全文書の文字起こし完了を目指すプロジェクトを開始",
+          "ビーンの手紙はNASAの便箋にタイプされており比較的読みやすいが、他の書簡は手書きのため判読が難しいものもある",
+          "著名なSF作家と宇宙開発の当事者たちとの個人的な交流を記録する一次資料として歴史的価値が高い"
+        ],
+        "importance": "宇宙探査の黎明期における人々の思想的交流を記録した貴重な一次資料が、市民参加型のクラウドソーシングによって保存・公開され、今後の宇宙史研究や一般への公開活用につながることが期待される。"
+      }
+    }
+  ]
+}
