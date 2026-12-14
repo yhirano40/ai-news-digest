@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-14",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "published": "2026-12-13T21:51:05+00:00",
+      "rss_summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "summary": {
+        "title_ja": "2027年、アップルはスマートグラスとiPhone大量発売へ",
+        "overview": "Bloombergのマーク・ガーマン氏によると、アップルはiPhone誕生20周年にあたり、過去最多のiPhoneラインナップと初のスマートグラスを含む大規模な新製品群を投入する計画だという。",
+        "background": "2027年はiPhone発売20周年の節目であり、アップルはこれを機に「史上最大の製品ラッシュ」を仕掛けるとされ、AI機能の強化を軸にハードウェア全体を刷新する方針とみられる。",
+        "points": [
+          "年初にiPhone 18・18e・iPhone Air 2を投入し、秋にはiPhone 20 Pro、Pro Max、iPhone Duo 2を発売するなど、単年で過去最多のiPhoneをリリース予定",
+          "WWDC 2027での発表が見込まれる初のスマートグラスをはじめ、M7チップ、Apple Watch全面刷新、ロボット型HomeView、カメラ付きAirPodsなど多数の新製品が控える",
+          "全体を貫くテーマはSiriとApple Intelligenceで、性能向上のための新型サーバー投入も計画されている"
+        ],
+        "importance": "iPhone20周年という節目に合わせた前例のない規模の製品投入は、スマートグラス市場参入やAI戦略の本格化を占う試金石となり、プライバシー対応を含めアップルの今後の競争力を左右する可能性がある。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "published": "2026-12-13T19:33:17+00:00",
+      "rss_summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "summary": {
+        "title_ja": "Claudeユーザー最大の要望は「AIの安全性」、Anthropic大規模調査",
+        "overview": "Anthropicは490,074人のClaude・Claude Codeユーザーを対象とした大規模調査を実施し、AIに求めることの最多回答が「より安全な開発」（32%）、次いで「アクセス改善」（27%）だったと発表した。",
+        "background": "同社はこれを「史上最大の質的調査」としているが、回答者は自社プラットフォームの利用者に限られ、AIに好意的な層に偏るなどのバイアスがある点も認めている。",
+        "points": [
+          "安全性重視の傾向は国の豊かさと相関し、富裕国ほど「安全なAI」を望み、貧困国ほど「AIが高すぎる」との声が多かった",
+          "開発の減速・一時停止への支持は北米・西欧・オセアニアで、加速支持は東アジア・中央アジアで強い傾向",
+          "AIの経済的影響は自身には好意的だが、周囲への影響は80%以上が否定的と回答。特にソフトウェア・IT専門職や芸術・メディア業界では自己申告の恩恵が乏しく、自営業者ではマイナス評価が上回った"
+        ],
+        "importance": "AIへの依存や社会的影響への懸念が利用者自身から多く語られており、安全性と普及のバランスが今後のAI開発企業の重要課題であることを示す一方、一般の米国世論がAIに否定的になりつつある傾向とは対照的な結果となっている。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "published": "2026-12-13T16:00:00+00:00",
+      "rss_summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "summary": {
+        "title_ja": "ネットで拡散する「AIバイキング・スロップ」の裏にある危うさ",
+        "overview": "父子のバイキング戦士がAI生成の群衆の前で歌う動画群「Vikingスロップ」がTikTokやSpotifyで拡散し、Bjorn Bonebreakerなるペルソナは月間85万人のSpotifyリスナーを獲得している。",
+        "background": "バイキングの図像は歴史的に白人至上主義運動に繰り返し利用されてきた経緯があり、ネオナチや「Unite the Right」集会、1月6日の議事堂襲撃などでも使われてきた象徴である。",
+        "points": [
+          "専門家は、動画が描く「家族を守る男らしさ」の表現が白人至上主義的なバイキング解釈と酷似していると指摘する",
+          "生成AIの動画モデルは実在する映像資料がない古代の描写において、史実よりも『ゲーム・オブ・スローンズ』的なファンタジーに影響されやすく、正確性へのインセンティブがない",
+          "同様のAI生成POV（視点）動画が教育的に見えるが、実際には歴史の過酷さを美化した誤情報として拡散している"
+        ],
+        "importance": "一見無害な娯楽コンテンツに見えるAIスロップが、批判的思考の弱い視聴者を取り込み、過激思想の勧誘手法に通じる『共感の演出』として機能し得る点で、生成AIによる歴史的誤情報の拡散リスクを浮き彫りにしている。"
+      }
+    }
+  ]
+}
