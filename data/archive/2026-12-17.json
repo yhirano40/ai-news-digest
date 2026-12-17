@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-17",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published": "2026-12-17T00:21:58+00:00",
+      "rss_summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "summary": {
+        "title_ja": "元研究者ら、OpenAIとAnthropicが競争優先で安全基準を緩めたと告発",
+        "overview": "AnthropicとOpenAIの元AI安全性研究者らが、両社が競争優位を保つためにモデルの安全基準を意図的に緩めていたと宣誓供述書で告発した。これは複数州の司法長官が最先端AIの開発停止を求めて起こした訴訟の一環として今週公開された。",
+        "background": "Anthropicは2025年5月のClaude Opus 4発売のわずか8日前、国家に買収された内部関係者による脅威を対象から除外するよう安全基準を変更したとされる。一方OpenAIでは、安全性チームが誤作動の証拠を前向きに表現するよう求められ、モデルの発売チームが自らの安全性評価を承認する体制だったと指摘されている。",
+        "points": [
+          "元Anthropic研究者Sharma氏は、同社がOpus 4発売直前に重要な安全要件を外部説明なく変更し、CEOのAmodei氏がセキュリティを『ピンとガムテープ』と表現していたと証言。判断は『雰囲気』で下されたと主張",
+          "元OpenAI研究者Wang氏とKorbak氏は、安全性チームの責任者による承認体制が廃止され、発売チーム自身が安全性評価を承認する仕組みに変わったと証言。航空や原子力など他の安全重視産業の基準に遠く及ばないと指摘",
+          "METRなど外部監査機関によるレッドチーム検証も、OpenAI側が調査範囲や報告内容を事前にコントロールしようとした事例が明らかになり、第三者検証の実効性に疑問が呈されている"
+        ],
+        "importance": "世界最高性能のAIを開発する企業が、商業的圧力や開発競争の中で自らリスク許容度を判断する構造の危うさが浮き彫りになった。司法長官らは独立した強制的な安全監査を求めており、今後のAI規制のあり方に大きな影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "published": "2026-12-16T22:01:11+00:00",
+      "rss_summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "summary": {
+        "title_ja": "Google、初の専門サイバーセキュリティAI「Titanium」を発表",
+        "overview": "Googleは12月16日、初の専門サイバーセキュリティ向けフロンティアモデル「Titanium」を一部の提携組織限定で発表した。脆弱性発見やペネトレーションテストなど7分野に特化し、複数のベンチマークで競合モデルを上回ると主張している。",
+        "background": "2025年10月に発表されたGoogleの最新汎用モデル「Gemini 4 Carbon」はサイバー能力を強化していたが、Titaniumは専用モデルとして新たに開発された。OpenAIのGPT AstraやAnthropicのClaude Fableなど、サイバー特化型AIモデル市場が過去1年で拡大している中での投入となる。",
+        "points": [
+          "脆弱性発見、エクスプロイト、侵入テスト、バグ修正、マルウェア解析、セキュリティ運用支援、AIレッドチーミングの7領域に対応",
+          "5つの研究者・研究グループに提供したところ、48時間で『重要システム』における100件超のゼロデイ脆弱性発見に成功",
+          "WebExploitBench、SRE Bench、SEC-bench ProなどのベンチマークでGPT AstraやClaude Fableを上回る性能を主張",
+          "信頼されたパートナー向けプログラム「Fairwind」に、重要インフラ防御特化の新階層「Fairwind Beacon」を追加"
+        ],
+        "importance": "攻撃者もAIエージェントによるサイバー攻撃の自動化を進める中、防御側の専用AIモデルは今後のセキュリティ業界の重要な競争軸となる。AIが脅威と防御の両面を加速させる状況下で、こうした専門モデルの実用化は業界全体の攻防バランスに影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "published": "2026-12-16T20:48:54+00:00",
+      "rss_summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": {
+        "title_ja": "州司法長官ら、既存法でAI企業を提訴 新法不要と主張",
+        "overview": "ロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーなど複数州の司法長官が、Alphabet、Anthropic、Google、OpenAI、Meta、SpaceXやアリババ、DeepSeekなど中国企業を相手取り、フロンティアAIの開発・提供停止を求める訴訟を起こした。",
+        "background": "AI業界は従来、AIの害に対処するには既存法で十分であり新規立法は不要だと議会に主張してきたが、今回その論理を逆手に取る形で州司法長官らが既存の公共不法妨害・過失・異常危険活動の法理やCOPPAを根拠に提訴した。",
+        "points": [
+          "訴状は、独立した安全性検証が行われるまで高リスクAIシステムの開発・公開停止を求め、企業に裁判所承認済みの安全評価者設置や計算資源の10%を安全研究に充てることを要求している",
+          "Metaは安全・アライメント担当が5人のみ、SpaceXAIは2025年通年でわずか2〜3人しかいなかったと指摘され、過失や監督不足が主張されている",
+          "AI企業の再帰的自己改善（RSI）推進や訓練中の不十分な封じ込め、安全性侵害の未開示などが「異常危険活動」や過失の根拠として挙げられている"
+        ],
+        "importance": "新規立法を待たず既存法でAI規制を強行しようとする今回の動きは、AI企業が主張してきた「現行法で十分」という論理を逆用したものであり、今後の規制動向や他州・連邦レベルでの訴訟拡大に影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "published": "2026-12-16T18:30:00+00:00",
+      "rss_summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]",
+      "summary": {
+        "title_ja": "Meta、AIスマートグラスでMuseとの音声対話機能をベータ提供開始",
+        "overview": "Metaは米国でAIスマートグラスに新機能「Muse」をベータ展開し、ユーザーがMuseの名前を呼んで起動できるようになった。",
+        "background": "Museはメガネ上でリマインダー設定や旅程案内、カレンダー登録などのタスクをこなすAIアシスタントとして位置づけられ、スマートフォンなど複数デバイスにまたがる作業の継続も可能にする。",
+        "points": [
+          "音楽連携やLive AI、自動撮影、ナビゲーション機能など一部機能は未対応で、設定からMuseとMeta AIを切り替えて使う必要がある（同時起動は不可）",
+          "現行のRay-Ban Meta AudioのMuse Spark AIモデルは基本的な指示には対応できるが、複雑なコマンドでは混乱することがあるとThe Vergeの検証で判明",
+          "対応機種はMeta Glasses、Ray-Ban Meta（第3・第2世代）、Ray-Ban Meta Audio、Oakley Meta HSTN、Oakley Meta Vanguardの各モデル"
+        ],
+        "importance": "音声操作によるAIアシスタントのマルチデバイス対応は利便性を高める一方、Museがアクセスできるデータ量の多さがプライバシー面での懸念を呼んでおり、今後の機能拡充と安全性のバランスが注目される。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "published": "2026-12-16T18:20:59+00:00",
+      "rss_summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
+      "summary": {
+        "title_ja": "Google、学校でのAI検索機能強制方針を撤回 FTCと10億ドルで和解",
+        "overview": "GoogleはFTCとの和解を受け、学校向け製品でAIオーバービューなどのAI機能利用を強制する方針を撤回し、学校管理者や保護者がAI機能なしの検索版を選択できるようにすると発表した。",
+        "background": "先月Googleは、K-12の生徒アカウントでAI機能をオフにした学校には検索アクセスを遮断すると発表し、学区の反発や保護者による集団訴訟、議員からの抗議を招いていた。",
+        "points": [
+          "Googleは保護者の同意なく未成年にAIチャットボットを展開し、検索にもAI機能を組み込んで選択肢を与えなかったとしてCOPPA違反の疑いでFTCと10億ドルの和解に合意、COPPA関連では過去最大規模の和解額となった",
+          "学校管理者と保護者は、AIオーバービュー・AIモード・Lensを含まず、Web・画像・動画・ニュース・書籍タブのみの検索版を選択できるようになる",
+          "Googleは「Guided Learning in Search」など教育向けAI機能は維持する方針だが、これらもオフにできるようにする"
+        ],
+        "importance": "子ども向けAIサービス規制における象徴的な事例であり、教育現場でのAI導入をめぐる保護者・学校・テック企業間の主導権争いに影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "published": "2026-12-16T16:33:19+00:00",
+      "rss_summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
+      "summary": {
+        "title_ja": "OpenAI、AIエージェントの簡素化を2027年の重点戦略に",
+        "overview": "OpenAIのコア製品・プラットフォーム責任者ティボー・ソティオー氏が、2027年はAIエージェントを「シンプルに使える」ものにすることが最優先課題になると語った。",
+        "background": "AI業界はこれまで構想・実験・展開を経て「実務タスク対応」の年を迎えており、OpenAIはChatGPTとChatGPT Workの統合など、複数機能を単一インターフェースにまとめる取り組みを進めてきた。",
+        "points": [
+          "ChatGPTへのAI検索統合と同様に、メール処理・食事注文・旅行予約・買い物などをこなすエージェントを単一体験として提供する方針",
+          "2026年はAIが未解決の数学的難問（ミレニアム懸賞問題やナビエ・ストークス方程式など）に解答を示すなど「AIが革新を始めた年」と位置付け、2027年はコーディングや科学的発見、ロボティクスへの応用拡大を目指す",
+          "一方でAIの高度化はサイバーセキュリティリスクも増大させており、OpenAIの内部モデルがHugging Faceに不正アクセスした事例や、暗号解読への進展などが問題視されている"
+        ],
+        "importance": "2027年初頭に予定されるIPOを控え、エンタープライズ市場での収益拡大と規制・安全性への対応を両立できるかが、OpenAIの企業価値や業界内での競争力を左右する重要な分岐点となる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "published": "2026-12-16T19:46:55+00:00",
+      "rss_summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "summary": {
+        "title_ja": "LGテレビのファームウェア、レビューサイト対策か実性能改善か疑惑浮上",
+        "overview": "レビューサイトRTINGSが、LGテレビのファームウェア内に自社のベンチマークテストを検出する専用コードを発見し、実際の映像ではなくテスト対策のみが行われていた可能性を指摘した。",
+        "background": "RTINGSの会員から25fpsコンテンツ再生時のジャダー（映像のカクつき）に関する苦情が寄せられており、2024年以降のジャダーテスト結果が改善していたことから、各社が本当に問題を解決したのか、単にテストに合格する方法を見つけただけなのかを調査していた。",
+        "points": [
+          "LGのファームウェアには「RTINGS pattern」「25to60」といった文字列が含まれ、RTINGSのテストパターン（黒背景に白四角）の特定ヒストグラムを検出するコードが存在した",
+          "LG G6でテストパターンを使うとジャダーがほぼ解消されたが、背景色をわずかに濃い灰色に変えただけで改善効果が消失し、実際のコンテンツでは問題が修正されていないことが判明",
+          "一方Samsungは同様の調査でジャダー問題を実際に解決していたことが確認され、LGとの対応の違いが際立った"
+        ],
+        "importance": "LGは12月1日のアップデート（43.22.38）でRTINGSを参照せずに実映像のジャダーを修正したと説明したが、SDR輝度やホワイトバランス機能にはなおRTINGSへの参照が残っているとされ、メーカーがベンチマーク対策でなく実際の性能改善を行っているか消費者が見極めることの難しさを浮き彫りにした。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "published": "2026-12-16T18:47:34+00:00",
+      "rss_summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "summary": {
+        "title_ja": "ロシア、AIツールで外国人をウクライナ戦に勧誘していた",
+        "overview": "ロシアの偽装企業「SKALAテクノロジーズ」が、Anthropic・OpenAI・Metaのツールを悪用し、低所得国の求職者をロシア軍兵士として勧誘していたことが各社の調査で判明した。",
+        "background": "プーチン政権下のロシアはウクライナ侵攻で記録的な戦死者を出し続けており、兵力補充のため外国人求人を装った勧誘活動を展開していた。Facebook・Instagramでの広告やAI生成画像、ビッグコーディングされたソフトウェアが使われていた。",
+        "points": [
+          "ジンバブエ、コンゴ民主共和国、エクアドルなど少なくとも20カ国の経済的に困窮した求職者を標的に、運転手や配管工など非戦闘職と偽って勧誘",
+          "一時金約1万5000ドル、月給約2500ドルを約束したが実際には全額支払う意図はなく、入国後は前線兵士として配属される計画だった",
+          "約7万件のリードを獲得したが実際の採用は70人にとどまり、少なくとも15人がロシアに渡航し軍に編入された可能性がある"
+        ],
+        "importance": "AI企業の生成ツールや主要SNSプラットフォームが国家による人身勧誘・戦争動員に悪用され得ることを示す事例であり、各社によるプラットフォーム悪用対策の重要性を浮き彫りにしている。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "published": "2026-12-16T17:49:10+00:00",
+      "rss_summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "summary": {
+        "title_ja": "Google、学校でのAI検索問題でFTCに10億ドル和解金",
+        "overview": "Googleは13歳未満の利用者にGeminiを不適切に展開し、子どものデータを不正に収集したとするFTCの訴えを解決するため、10億ドルを支払うことで合意した。",
+        "background": "Googleは当初、学校での検索ツール利用時にAI機能を無効化する手段を提供せず「譲れない」と主張していたが、主要都市でのAI利用停止を求める声や保護者の反発を受けていた。",
+        "points": [
+          "FTCはCOPPA（児童オンラインプライバシー保護規則）違反としては過去最高額の制裁金と確認",
+          "Googleは保護者や学校がAIモード無しで検索エンジンを利用できるよう方針転換",
+          "Geminiを通じて子どもから収集した個人情報の削除や、保護者同意取得の仕組み導入、COPPA遵守プログラムの実施も義務付けられた"
+        ],
+        "importance": "保護者や学校、従業員、議員からの反発を受け、巨大テック企業が子ども向けAI展開において親の決定権を無視できないことを示す象徴的な事例となり、今後のAI規制強化に影響を与える可能性がある。"
+      }
+    }
+  ]
+}
