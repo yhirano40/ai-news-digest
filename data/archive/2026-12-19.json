@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-19",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-19T20:43:28+00:00",
+      "rss_summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "summary": {
+        "title_ja": "FAA内部告発者、AIツール導入で管制官が混乱と訴え",
+        "overview": "FAAの航空管制官マイケル・レジェント氏が、AIツール「SMARTシステム」の性急な導入により同僚が「混乱し苛立っている」と議会への内部告発で明らかにした。",
+        "background": "今秋、SMARTシステムの推奨内容が現場専門家の判断と食い違う事例が複数発生し、現場に混乱と余計な業務負担をもたらしたとされる。",
+        "points": [
+          "レジェント氏はSMARTシステム自体の有用性は否定していないが、性急な実装が航空旅客へのリスクを高めていると主張",
+          "FAA長官ブライアン・ベッドフォード氏は、高高度での航空機監視を含む管制業務の一部をAIに担わせる方向を推進しているとNYTが報道",
+          "先月にはFAAが全国規模の地上待機措置を発令し数千便が欠航・遅延したが、当局は定期メンテナンスが原因でAI関連の証拠はないと説明"
+        ],
+        "importance": "航空管制という高い安全性が求められる領域へのAI導入の是非が問われており、拙速な実装が安全リスクを高める可能性を示す事例として今後の規制・運用方針に影響を与えうる。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "2026-12-19T20:05:57+00:00",
+      "rss_summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "summary": {
+        "title_ja": "Anthropicのモデル研究制限、安全策か競合潰しか論争に",
+        "overview": "Anthropicはクロード共同創業者サム・マキャンドリッシュが、次期Opusモデルで事前学習に関するAI研究を制限すると発表し、SNS上で反競争的だとの批判が噴出した。",
+        "background": "AnthropicはCEOダリオ・アモデイが以前から「フロンティアのペース調整」を提唱するなど安全重視の姿勢を示してきたが、過去にユーザーに通知せず回答を弱める安全策を導入していたことが発覚し、既に信頼を損ねていた経緯がある。",
+        "points": [
+          "新制限では「計算倍率（compute multiplier）」発見につながる研究を阻止し、Claude Opus 5.5を超える能力向上を防ぐ狙いがあるとマキャンドリッシュは説明",
+          "ブロックは完全ではなく誤検知もあり得るとしつつ、ユーザーには旧モデルでの作業継続を認めるとした",
+          "Anthropic社内での利用には同様の制限を課していない点について、外部からは『社内の自己改善は安全上問題ないのか』との批判が出ている"
+        ],
+        "importance": "Epic Gamesのティム・スウィーニーCEOやデビッド・サックス氏らから、安全性を名目にした独占・競合排除ではないかとの疑念が強まっており、AI企業による自主規制の正当性や業界全体の規制のあり方に影響を与える可能性がある。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-18T23:43:27+00:00",
+      "rss_summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "summary": {
+        "title_ja": "a16zマーティン・カサド氏、AIセキュリティの脅威論に反論",
+        "overview": "Andreessen HorowitzのAI投資家マーティン・カサド氏が、AIによるサイバー攻撃の急増は懸念されるほどのリスクではないとの見解をTechCrunchのインタビューで示した。",
+        "background": "AI研究所が巨額の開発費を投じた結果、AIが「世界最高のハッカー」にもなり得る状況が生まれ、企業のCISOたちはAIによる攻撃増加に警戒を強めている。",
+        "points": [
+          "カサド氏は、AIにより誰もが最高のハッカーになれる一方、誰もが最高の防御者にもなれる点で攻守は対称的だと指摘",
+          "初期のインターネット時代には非対称なリスク構造（攻撃者側が有利）があったが、AI時代はそうではないと分析",
+          "現在のAI攻撃の多発は、脆弱性発見とパッチ適用が進む「Y2K的な過渡期」の一時的な成長痛だとの見方を示した"
+        ],
+        "importance": "AI分野の著名投資家による楽観的な見解は、AIセキュリティを巡る過度な恐怖論に一石を投じるものであり、今後の企業のAI防御投資戦略にも影響を与える可能性がある。ただしバイオ兵器などAIの他のリスク領域については同氏も専門外として明言を避けている。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T15:00:00+00:00",
+      "rss_summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+      "summary": {
+        "title_ja": "2026年、AIは進化し反発も拡大した一年を振り返る",
+        "overview": "The Vergeのシニアテック記者ハイデン・フィールド氏が、2026年のAI業界を総括するポッドキャストに出演し、モデルの急速な能力向上と、それに伴う社会的反発の高まりについて議論した。",
+        "background": "2026年はAIがチャットボットからエージェントへと進化し、OpenAIが驚異的な操作速度を持つ新ツール「Skydive」を発表するなど、技術的進展が顕著だった一方、データセンター建設や巨額資金、テック企業幹部のホワイトハウス出入りなどに対する世間の反発も強まった。",
+        "points": [
+          "AnthropicはエンタープライズAI企業から上場企業へと転身し、Nvidiaのジェンセン・フアンCEOは業界の顔から米議会公聴会の中心人物へと立場が変化した",
+          "新たに発足する民主党主導の議会がAI業界への説明責任追及を公約しており、2027年にはさらなる公聴会が予想される",
+          "記者はAI報道の姿勢（業界を後押ししすぎているか、過度に懐疑的か）について読者から多くの意見を受けており、7年にわたるAI取材経験を踏まえ年次の視点を調整してきたと説明"
+        ],
+        "importance": "AI技術の実用性に対する懐疑論が薄れつつある一方、業界の経済的・政治的影響力への監視は強まっており、2027年の議会動向や規制の行方がAI業界の今後を左右する重要な局面となる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published": "2026-12-19T14:00:00+00:00",
+      "rss_summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+      "summary": {
+        "title_ja": "AIはGTA VIを作れない――Epic幹部の楽観論への反論",
+        "overview": "Epic Games COOのダニエル・ヴォーゲル氏が「AIがあればGTA VIのような大作ゲームも少人数・短期間で開発可能」と発言したことに対し、The Vergeが技術論と創作の本質を混同していると批判した記事。",
+        "background": "GTA VIは2015年頃から数千人規模のチームが開発してきた作品で、米国史上最大級のローンチを記録した大ヒット作。Epic CEOのティム・スウィーニー氏も「AIで改善・高速化できる部分はすべて活用する」と発言しており、Fortniteの開発現場でもAIの活用が広がっている。",
+        "points": [
+          "ヴォーゲル氏は「GTAは分解可能な要素の集合体であり、世界規模のコンテンツや相互作用システムなどの機械的部分はAIで数ヶ月で実現可能」と主張し、人間の役割は方向性や審美眼の付与に限定されると述べた。",
+          "筆者は、GTA VIの魅力は技術力だけでなくストーリー、キャラクター、世界設計、音楽選定など人間による緻密な作り込みにあると指摘し、AIでは代替できないと反論。",
+          "同様の例として、クリストファー・ノーラン監督『オデュッセイア』をAIで再現しようとした2作品（『Odysseus: The Fall』とGrok版）が共に低品質で、実際のヒット作の興行成績に遠く及ばなかった事例を挙げている。"
+        ],
+        "importance": "ゲームや映画といった大規模創作物の価値は、技術的効率化だけでなく人間の創造性や細部への配慮によって生まれることを示す事例であり、AI推進派の過度な楽観論に警鐘を鳴らす内容として、今後のゲーム・エンタメ業界におけるAI活用の在り方を考える上で重要な指摘となっている。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published": "2026-12-19T13:00:00+00:00",
+      "rss_summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
+      "summary": {
+        "title_ja": "The Verge「Installer」2026年ベスト特集：年末総括号",
+        "overview": "The Vergeのニュースレター「Installer」第156号は、2026年最後の配信として今週のおすすめコンテンツ紹介に加え、読者から寄せられた「今年生活に定着した新しいモノ・習慣」の年間総括を特集した。",
+        "background": "Installerは製品や文化的トピックを幅広く扱う人気ニュースレターで、読者参加型の推薦コーナーが恒例となっている。今年はAIチャットボットやデジタルガジェットなど新しいアイデアが次々登場した1年で、編集長が読者に年間ベストを募ったところ多数の返信が寄せられた。",
+        "points": [
+          "今週の注目として『Dune: Part Three』『Avengers: Doomsday』などの映画、Insta360の写真フレーム「Toast」、ChatGPTの新機能「Skydive」、Spotifyオーディオブック共有機能、Claudeの音声入力機能「quick write」などが紹介された。",
+          "読者からの年間総括では「Googleサービス離れ（Fastmail・Proton・Kagi・Firefoxなどへの移行）」が顕著な傾向として浮上。",
+          "専用デバイス人気の復活（Xteink電子書籍リーダー、コンパクトデジカメ、携帯ゲーム機）、Sonos・KEF・ShokzなどオーディオギアのアップグレードやClaude Code・Codexを使った自作アプリ開発の広がりも報告された。"
+        ],
+        "importance": "読者コミュニティの生の声から、AIチャットボット一辺倒ではなく単機能デバイスへの回帰やGoogle離れといった消費者トレンドが浮かび上がっており、2026年のテクノロジー消費の実態を映す貴重な事例となっている。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "published": "2026-12-19T12:15:32+00:00",
+      "rss_summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "summary": {
+        "title_ja": "トランプ政権、緩いメタン排出規制を恒久化へ",
+        "overview": "トランプ政権がEPAを通じ、石油・ガス施設からのメタン排出に関する規制案を発表した。バイデン政権時代の規制より大幅に緩い内容ながら、法的に恒久化を目指す内容となっている。",
+        "background": "2016年のオバマ政権以来、メタン規制は政権交代のたびに策定・撤回・緩和が繰り返され、10年間にわたり安定した連邦基準が存在しない状態が続いてきた。欧州・アジアの大口輸入先がLNG等のメタン排出基準を導入し始めたことで、石油業界自体も明確で持続的な国内規制の制定を求めている。",
+        "points": [
+          "新提案は、不要なガスの焼却・放出（フレアリング／ベンティング）規制を緩和し、バルブやポンプなど機器基準も緩和、生産量が少ないが排出量の多い「限界井戸」を規制対象から除外する内容。",
+          "2024年の最高裁判決でシェブロン法理が覆され、規制機関の裁量権が縮小したことを受け、トランプ政権は司法審査に耐えうる「恒久的」な規則設計を重視している。",
+          "ExxonMobilやBPなど大手石油会社は以前から、国際市場での販売継続のために統一的な連邦規制の必要性を訴えてきた経緯がある。"
+        ],
+        "importance": "メタンは20年間でCO2の80倍の温室効果を持つとされ、排出削減は短期的な地球温暖化対策として国際的に重視されている。今回の規制が最終的に定着すれば、米国の石油・ガス産業の排出基準が今後長期にわたり固定化される可能性があり、気候変動対策と産業界の国際競争力の両面に大きな影響を与える。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+      "published": "2026-12-18T17:45:32+00:00",
+      "rss_summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "summary": {
+        "title_ja": "Ars Technica恒例チャリティー募金、景品抽選はまだ間に合う",
+        "overview": "Ars Technicaが毎年恒例のチャリティードライブを実施中で、寄付をすると総額約4000ドル相当の景品が当たる抽選に参加できる（購入は不要）。",
+        "background": "募金開始から数日で100人以上の読者がElectronic Frontier Foundation（EFF）またはChild's Playに計1万4000ドル以上を寄付し、現在EFFへの寄付がおよそ6対4の割合でリードしている。",
+        "points": [
+          "過去最高だった2020年の寄付総額5万8000ドル以上にはまだ及ばない状況。",
+          "募金期間は2027年1月4日（月）まで継続予定。",
+          "参加方法や景品の詳細はキックオフ投稿で確認可能。"
+        ],
+        "importance": "読者参加型のチャリティー企画を通じて、デジタル権利保護団体EFFや子ども向け支援団体Child's Playへの支援を呼びかけており、まだ寄付・応募のチャンスが残っている点が重要。"
+      }
+    }
+  ]
+}
