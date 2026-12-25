@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-25",
+  "articles": [
+    {
+      "source": "The Verge",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "published": "2026-12-25T12:00:00+00:00",
+      "rss_summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "summary": {
+        "title_ja": "ジェンセン・フアン復帰劇が映す「創業者神話」の闇",
+        "overview": "NVIDIAのジェンセン・フアンCEOが不倫問題で一旦辞任した後、イーロン・マスク氏らの後押しもあり復帰。しかし議会証言での対応がさらなる物議を醸し、筆者は彼を現実から乖離した「創業者」の典型例として批判している。",
+        "background": "フアン氏は中国情報機関と関係のある実業家、および部下との不倫が発覚し辞任していたが、本人の復帰希望と従業員の歓迎を受けて取締役会が復帰を承認した。背景には、スティーブ・ジョブズに代表されるシリコンバレーの「創業者神話」があり、創業者は一般的な企業統治のルールの例外とみなされがちな文化がある。",
+        "points": [
+          "NestléやAccentureのCEOが同様の不倫問題で解任された一方、NVIDIAでは「創業者」であるがゆえに特別扱いされた点が対照的である。",
+          "2009年創業のAndreessen Horowitzが掲げた「創業者フレンドリー」路線以降、VC業界は創業者に強い支配権を与える競争を繰り広げ、創業者を絶対的な存在として扱う風潮を助長してきた。",
+          "こうした『創業者モード』文化は、ミドルマネジメントを排除し、創業者個人の判断に権限を集中させる構造を生み、ガバナンス上のリスク（いわゆるキーマンリスク）を高めている。"
+        ],
+        "importance": "巨大テック企業の経営トップが説明責任を免れる「創業者特権」が常態化すれば、企業統治や株主・従業員の信頼に深刻な影響を及ぼしかねず、AI業界を主導するNVIDIAのケースはその象徴的な警鐘となる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "published": "2026-12-25T11:00:28+00:00",
+      "rss_summary": "This holiday season, give the gift of repairability.",
+      "summary": {
+        "title_ja": "煙感知器も牛乳パックのように期限切れ、修理可能な製品を選ぼう",
+        "overview": "筆者のGoogle Nest Protect煙感知器が製造から10年で寿命を迎え、認証基準上は一酸化炭素センサーだけが劣化しても本体ごと120ドルで交換が必要だった事例を紹介している。",
+        "background": "分解すると回路基板やスピーカー、煙検知チャンバーなど大半の部品は正常で、劣化していたのは基板に直付けされた小さな電気化学式の一酸化炭素センサーのみだった。10ドル以下で代替センサーも見つかったが、命に関わる機器への素人のはんだ付け修理は避けた。",
+        "points": [
+          "米国家庭は電子機器に年間約1767ドルを支出しており、消費者団体PIRGは修理を選べば年間382ドル（21.6%）節約できると試算している",
+          "筆者は今年、電子レンジの修理には成功（部品代11.89ドル）したが、電動歯ブラシはネジなし筐体で電池交換も再封止もできず買い替えとなった",
+          "製品の修理のしやすさは、部品のはんだ付け方法や筐体設計、認証基準の仕組みによって大きく左右される"
+        ],
+        "importance": "修理可能性を前提とした製品設計が広がれば、家庭の支出削減だけでなく電子廃棄物の削減にもつながるため、ホリデーシーズンのギフト選びにおいて「修理のしやすさ」が重要な判断基準になり得る。"
+      }
+    }
+  ]
+}
