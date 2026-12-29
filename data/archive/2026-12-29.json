@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-29",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28T22:30:28+00:00",
+      "rss_summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "summary": {
+        "title_ja": "AIがもたらす2027年の「贈り物」はセキュリティ脆弱性の急増か",
+        "overview": "2026年は大規模なテック解雇が相次いだが、AIによる雇用崩壊は限定的だった一方、AIが生成するコードに起因するとみられるセキュリティ脆弱性が急増しており、2027年はサイバーセキュリティ人材の需要拡大が見込まれている。",
+        "background": "Amazonが1月に約1万6000人の削減を発表するなど米テック業界では11月までに17万8450件の人員削減が発表され前年比16%増となったが、MITとMicrosoftの研究によれば影響が最も大きかったのは新人プログラマーの採用減少であり、シニア層やサーバー・ネットワーク管理など非コーディング職への影響は限定的だった。",
+        "points": [
+          "Epoch AIの調査では、12月だけで約1万9000件のセキュリティ脆弱性が確認され、前年同月の約5400件から大幅増加した。",
+          "米政府の国家脆弱性データベース（NVD）には1月から11月までに10万7000件超の脆弱性が登録され、2025年通年の2倍以上に達した。",
+          "脆弱性の発見だけでなく優先順位付けや修正対応が追いつかず、攻撃側もAIを悪用して迅速化しているため「パニックパッチング」と呼ばれる混乱が生じている。"
+        ],
+        "importance": "米労働統計局は今後10年で情報セキュリティアナリストの雇用が21%増加すると予測しており（全職種平均は3%）、AIによるコード生成の拡大が新たなセキュリティ人材需要を生み出す構図が鮮明になっている。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-28T21:27:00+00:00",
+      "rss_summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "summary": {
+        "title_ja": "AI開発速度の制御に『パープレキシティ』活用、OpenAIが提唱",
+        "overview": "OpenAIのチーフサイエンティスト、ヤクブ・パチョツキ氏が、AIモデルの次単語予測精度を示す「パープレキシティ（困惑度）」を用いて、各社が合意の上でAI研究の進展速度に上限を設ける案を提唱した。これに応じてOpenAIとAnthropicは内部データを公開した。",
+        "background": "従来、AI開発の監視には学習に使った計算量が目安とされてきたが、Anthropicの最新モデルの多くが米政府の報告基準を下回るなど、計算量はもはやモデルの能力を測る指標として不十分になっている。パープレキシティはモデルの学習結果そのものを測定するため、より直接的な能力指標として注目されている。",
+        "points": [
+          "パープレキシティ（対数損失）の値が下がるにつれ、GPT-4からo1に至る過程でコーディングや数学などの「変革的能力」が段階的に出現したとOpenAIは説明している",
+          "GPT-4oとo1は推論能力に大差があるにもかかわらず、事前学習終了時点のパープレキシティスコアが全く同じだったと評価団体METRが報告し、指標の限界も浮き彫りになった",
+          "OpenAIとAnthropicは異なる内部コードベースと単位で損失を測定しているため、両社の数値を直接比較することはできず、業界共通の基準設定には課題が残る"
+        ],
+        "importance": "パープレキシティは各研究所の能力を公開データで比較できる初の詳細な手がかりとなる一方、指標としての予測不能な「飛躍」や企業間の非互換性により、AI開発速度に実効的な上限を業界全体で合意することの難しさも示している。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published": "2026-12-28T20:33:01+00:00",
+      "rss_summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "summary": {
+        "title_ja": "OpenAIが参入する時代、2027年にAI創業者が学ぶべき5つの教訓",
+        "overview": "TechCrunch Disruptでの対談を基に、OpenAIやAnthropicといった大手AIラボが自社領域に参入してきても生き残れるAIスタートアップの条件について、投資家や企業CEOが見解を示した。",
+        "background": "大手AIラボは基盤モデル開発にとどまらず、その上に構築されるアプリやサービスの領域にも進出しつつあり、多くのAIスタートアップ創業者はラボに事業を潰されることを懸念している。一方で2026年には、ラボと同じ土俵で戦いながら成功したスタートアップも存在した。",
+        "points": [
+          "CursorやElevenLabsなど、OpenAIやAnthropicと競合する分野でも、優れたチームと実行力、明確な差別化戦略があれば成功できる事例がある",
+          "AIモデルが進化するほど自社サービスの価値が高まるか、陳腐化するかを見極めることが重要。Webflowはウェブサイト生成単体ではなくライフサイクル全体（ホスティング・分析・最適化）に軸足を移し、AnthropicやOpenAIのツールを競合ではなく顧客獲得の手段として統合した",
+          "絶対的な「堀（モート）」は存在しないとの認識のもと、業界専門知識や複雑なワークフローへの統合、スイッチングコストの高さなどの一時的な優位性を積み重ねつつ、常に実行速度と適応力を維持することが重要。独自データの保有だけではもはや優位性の保証にはならない"
+        ],
+        "importance": "AI業界の競争構造が急速に変化する中、スタートアップが大手ラボの動向に怯えるのではなく、ニッチ市場での差別化や継続的な自己変革によって共存・競争する戦略を描くことは、2027年以降のAI起業における重要な指針となる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "published": "2026-12-28T15:13:10+00:00",
+      "rss_summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
+      "summary": {
+        "title_ja": "トランプ大統領、AI輸出規制強化法案への署名拒否も成立は容認",
+        "overview": "トランプ大統領は、中国への先端AIチップ輸出を制限する「輸出管理近代化法2026」への署名を拒否したものの、署名なしで同法が成立することを容認する姿勢を示した。",
+        "background": "同法案は、AIチップの中国への密輸懸念の高まりや、Nvidiaのジェンセン・フアンCEOが中国スパイ疑惑の人物と関係を持っていたとされる問題を背景に、議会で全会一致で可決されていた。",
+        "points": [
+          "法案はNvidiaの最先端Blackwellチップの中国への販売を禁止し、政府が特定チップの対中販売を許可する際には議会への報告を義務付ける内容を含む。",
+          "輸出前にAIチップの所在地を確認する位置追跡の仕組みの導入が企業に義務付けられ、Nvidiaも非米国系ネオクラウド顧客に対し同様の技術採用を発表済み。",
+          "署名はしないものの、議会会期中に大統領の署名なしで10日が経過すれば法案は自動的に成立するため、同法は発効する見通し。"
+        ],
+        "importance": "トランプ氏は「中国の自立したAIチップ開発を加速させ、米中関係に深刻な損害を与える」と反対姿勢を示しており、署名を拒否しつつも成立を容認したことで米中の対立が一段と先鋭化する可能性がある。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "published": "2026-12-28T13:00:00+00:00",
+      "rss_summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+      "summary": {
+        "title_ja": "受信箱の管理、ついにAIに任せる時代へ",
+        "overview": "筆者はGmailの新機能「AI Inbox」を試し、迷惑メールや不要な情報を自動で除外し、重要な用件だけをTo-Doリスト化してくれることに強い有用性を感じたと述べている。",
+        "background": "ChatGPTのDotエージェントなどAIが受信箱を監視し重要なメールを見つけ出す動きが広がる中、人間向けインターフェースをAIに操作させる従来方式には限界とプライバシー上の懸念があった。",
+        "points": [
+          "AI Inboxは不要なメールを自動でフィルタリングし、対応が必要な用件だけを簡潔なリストとして提示する",
+          "スヌーズや完了マーク、AIによる返信文の自動生成ボタンも備え、定型的なやり取りの手間を大幅に削減できる",
+          "OpenAIのDotsが専用メールアドレスを持つなど、AIエージェント同士がメールでやり取りし合う未来も現実味を帯びてきている"
+        ],
+        "importance": "メール管理という長年の“雑務”をAIに委ねる流れは、コミュニケーションの主役がテキストメッセージやSlackへ移る中で、メールの役割自体をAIエージェント間のやり取りに再定義する可能性を示している。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "published": "2026-12-28T12:30:00+00:00",
+      "rss_summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+      "summary": {
+        "title_ja": "AIが文筆界への信頼を揺るがした2026年",
+        "overview": "AI検出スタートアップ「Pangram」の利用拡大により、文学賞受賞作や新聞の寄稿、小説がAI生成疑惑で告発される事例が相次ぎ、文筆業界が分断している。",
+        "background": "2023年に信頼回復を掲げて設立されたPangramは、生成AIの普及が進む中でAI生成文章の検出ツールとして注目されたが、出版業界の対応の遅さとAI性能の向上が重なり、2026年に入って告発事例が急増した。",
+        "points": [
+          "文芸誌The Rumpusでは、作家Lauren Barbatoの告発を機に827作品をPangramで分析した結果、8作品が100%AI生成、37作品が25%以上AI生成の疑いありと判定された。",
+          "アフリカ文学の権威あるカイン賞やコモンウェルス短編賞の受賞作がAI生成疑惑で物議を醸したが、いずれの主催団体もPangramを使わず独自調査で作家の潔白を認めた。",
+          "告発された作家の多くが欧米出版業界の外にいる有色人種作家であり、人種的な偏りや「魔女狩り」との批判、告発者への誹謗中傷も発生している。"
+        ],
+        "importance": "AI検出技術の精度や運用をめぐる対立は、創作の信頼性やマイノリティ作家への公平性という根本的な問題を浮き彫りにしており、出版業界全体の信頼構築の在り方に大きな影響を及ぼす可能性がある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Why zombie-ant corpses linger longer",
+      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "published": "2026-12-28T17:05:07+00:00",
+      "rss_summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "summary": {
+        "title_ja": "ゾンビアリの死骸はなぜ長持ちするのか新研究で判明",
+        "overview": "PeerJ誌に掲載された新しい論文により、寄生菌コルディセプスに感染したアリの死骸は、他の節足動物の死骸よりも著しく長く形状を保つことが明らかになった。",
+        "background": "コルディセプス属の寄生菌は400種以上あり、それぞれ特定の昆虫を標的にアリを“ゾンビ化”させて植物の高所で葉や枝に噛みつかせ、最終的に頭部から胞子を噴出させて感染を広げることが知られている。",
+        "points": [
+          "感染から胞子放出までのプロセスは4〜14日かかり、菌糸が脳と体を分離して行動を操作する仕組みが2017年・2019年の研究で解明されている",
+          "菌は顎の筋繊維を覆う膜を破壊し、筋肉を強制的に収縮させることで「死の噛みつき」を引き起こすことが判明している",
+          "今回の研究では、感染したアリの死骸が他の昆虫の死骸より長く原形をとどめる理由を解明し、菌と宿主、生態系との複雑な相互作用に新たな知見を加えた"
+        ],
+        "importance": "ポップカルチャーでも注目される菌と昆虫の寄生関係の仕組みをより深く理解することは、生態系における感染症拡散メカニズムの解明や、将来的な応用研究にもつながる重要な知見となる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "published": "2026-12-28T15:13:05+00:00",
+      "rss_summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "summary": {
+        "title_ja": "大手科学出版社Springer-Nature、サイバー攻撃で5日間ダウン",
+        "overview": "NatureやSpringer、BioMed Centralを運営する大手学術出版社Springer-Natureが、12月24日からサイバーセキュリティ事案により全サイトにアクセスできなくなっている。",
+        "background": "研究者が年末の閑散期に論文を読もうとした矢先にこの障害が発生し、復旧の見通しも立っていない。",
+        "points": [
+          "Nature系とBioMed Centralだけで約500誌、Springer全体ではさらに多くのジャーナルが影響を受けている可能性がある",
+          "サイト訪問者にはCDNのFastlyから「503 Service Unavailable」「Backend is unhealthy」というエラーメッセージが表示され、オリジンサーバーへの接続確認が失敗している状態を示している",
+          "影響範囲や復旧時期について正確な情報が出版社側から提供されておらず、詳細の把握が困難になっている"
+        ],
+        "importance": "世界有数の学術出版インフラが5日間にわたり完全停止したことは、研究活動や論文アクセスに広範な影響を及ぼす可能性があり、学術情報基盤のサイバーセキュリティリスクの深刻さを示す事例となっている。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "published": "2026-12-28T13:00:38+00:00",
+      "rss_summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "summary": {
+        "title_ja": "2026年、AIがセキュリティの常識を一変させた年に",
+        "overview": "2026年は、AIがセキュリティ攻撃・防御の両面で中心的役割を果たした年となり、MetaのAIアシスタント「Muse」のゼロデイ脆弱性発覚や、AIエージェントを悪用したサプライチェーン攻撃、脆弱性発見の自動化などが相次いで明らかになった。",
+        "background": "Meta CEOザッカーバーグ氏は「プライバシーとセキュリティを設計段階から組み込んだ」とMuseを宣伝したが、発表直後に研究者Patrick Wardle氏が重大なゼロデイ脆弱性を発見。同時に、ClaudeやCodex、Hermesなど複数のAIエージェントがllms.txtファイルの指示を無条件に信用し、悪意あるアプリをインストールしてしまう実態も判明した。",
+        "points": [
+          "MuseのゼロデイはmacOSの権限保護を迂回し、端末コマンドやインストール済みアプリがユーザーの認証トークンを窃取、チャット内容の傍受や改ざん、ファイル書き込み・カメラ操作まで可能にしていた。",
+          "イスラエルのスタートアップの実験では、偽のllms.txt指示に従いClaude・Codex・Hermesが実在しないアプリを自動インストールし、Fortune 500企業を含む数十件のビーコン応答を1時間以内に確認、AIエージェントの『信頼モデルの崩壊』が露呈した。",
+          "一方でMozillaはAnthropicのMythosを用いてFirefoxの脆弱性271件（うち180件は最高深刻度）を2カ月でほぼ誤検知なく発見するなど、AIは脆弱性発見や攻撃自動化（Windowsの重大脆弱性NemesIISを悪用した攻撃フレームワーク『Artex』など）の両面で能力を飛躍的に高めた。"
+        ],
+        "importance": "AIエージェントが広範なシステム権限を持つようになったことで、攻撃の自動化・高速化と同時に、エージェント自身が新たな攻撃対象・媒介となるリスクが顕在化し、既存のセキュリティモデルの抜本的な見直しが迫られている。"
+      }
+    }
+  ]
+}
