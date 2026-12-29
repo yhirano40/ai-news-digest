@@ -162,6 +162,132 @@
         ],
         "importance": "AIエージェントが広範なシステム権限を持つようになったことで、攻撃の自動化・高速化と同時に、エージェント自身が新たな攻撃対象・媒介となるリスクが顕在化し、既存のセキュリティモデルの抜本的な見直しが迫られている。"
       }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "2026-12-29T23:23:56+00:00",
+      "rss_summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "summary": {
+        "title_ja": "TechCrunch編集部が選ぶ2026年の特ダネ総集編",
+        "overview": "TechCrunchは2026年、防衛企業の機密流出事件からAI企業の水増しARR問題まで、独自取材による数々のスクープを報じた。その代表例を年末にまとめて振り返った。",
+        "background": "同社は単なるニュース速報だけでなく、公文書の調査や匿名ソースへの取材を通じた調査報道に力を入れており、サイバーセキュリティ、AI、EV、VC業界など幅広い分野で独自ネタを発掘してきた。",
+        "points": [
+          "米防衛関連企業Trenchantの幹部がハッキングツールをロシアに売却し、7年超の禁錮刑を受けた事件を詳細に追跡した報道",
+          "半導体スタートアップPositronが2億3000万ドルを調達し評価額10億ドルに達したことをいち早く報じ、後に8億7500万ドル・評価額50億ドルの追加調達も確認",
+          "OpenAIに対するストーキング被害者からの訴訟や、WaymoがAV故障時に警察官らに運転を委ねている実態など、AIサービスの社会的リスクを暴いた調査報道も展開"
+        ],
+        "importance": "これらのスクープは、AIブームの陰にある誇大な評価や安全性の欠如、企業の不正行為を可視化し、業界の透明性向上や規制強化の議論を後押しする重要な役割を果たしている。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-29T20:15:00+00:00",
+      "rss_summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "summary": {
+        "title_ja": "シャオペン、ヒューマノイドロボットが自動車より稼ぐ可能性に言及",
+        "overview": "中国EVメーカーXPengの何小鵬CEOは、同社のヒューマノイドロボット事業が3〜4年以内に自動車事業を上回る利益を生む可能性があるとTechCrunchに語った。同社は2027年1月にヒューマノイドロボット「IRON」の量産開始を計画している。",
+        "background": "XPengは2018年からロボット分野に投資しており、四足・二足歩行型など複数世代のロボットを開発してきた。過去3〜4年で自動運転技術と、車両・ロボット共通の「フィジカルAI」アーキテクチャを並行して開発してきたという。",
+        "points": [
+          "自動車技術の約75％がナビゲーションや障害物回避、AI計算処理などの面でヒューマノイドロボットに転用可能だとCEOは説明。将来的にはロボット技術の進歩が逆に車両にフィードバックされると予測",
+          "XPengはUnitree、AgiBot、Teslaなどとは異なり、AI・データシステム・ハードウェア・ソフトウェアを一体で開発する点が差別化要因と主張",
+          "まずは接客・店舗案内などの法人向け用途から展開し、2027年第1四半期までに30〜40言語対応（オフライン動作含む）を目指す"
+        ],
+        "importance": "自動車とロボット事業の技術共有によるシナジーを追求する動きは、EVメーカーが次の成長軸をどう見出すかの試金石となる。一方でハードウェアの複雑さや労働代替への懸念など、実用化に向けた課題も浮き彫りになっている。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "published": "2026-12-29T16:05:00+00:00",
+      "rss_summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "summary": {
+        "title_ja": "NVIDIA、2023年以降のスタートアップ投資総まとめ",
+        "overview": "NVIDIAはOpenAIやAnthropic、xAIなど主要AI企業に巨額出資を行い、2026年にはPitchBook調べで139件の投資案件に参加するなど、AI業界最大級の投資家となっている。",
+        "background": "ChatGPT登場以降、NVIDIAはGPU需要の急増で収益と時価総額を飛躍的に伸ばし、潤沢な資金を背景にAIエコシステム拡大のためスタートアップへの出資を加速させてきた。一方で2026年末にはCEOジェンセン・ファン氏のスキャンダルを受け株価が高値から約40％下落する危機にも直面した。",
+        "points": [
+          "OpenAIには累計で最大1000億ドル規模の戦略的投資を実施し、2026年3月の1220億ドル調達ラウンドでは300億ドルを出資。",
+          "AnthropicにもMicrosoftと共に最大100億ドルを出資し、Grace BlackwellやVera Rubinシステムの購入を含む循環的な取引関係を構築。",
+          "Groqとは200億ドル規模のライセンス契約を締結し創業者らを引き抜くなど、単純な出資にとどまらない多様な関与形態を展開。"
+        ],
+        "importance": "NVIDIAの投資はAI業界の資金循環と技術供給網を支える中核的存在となっており、同社の経営危機や投資方針の変化が今後のAIスタートアップ全体の資金調達環境に大きな影響を及ぼす可能性がある。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "published": "2026-12-29T22:44:41+00:00",
+      "rss_summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+      "summary": {
+        "title_ja": "Meta AI責任者、人間を「愚か」と発言し脱AI後の無労働社会を予測",
+        "overview": "Meta最高AI責任者のアレクサンダー・ワン氏が非公開イベントで「我々人間は愚かだ、AIは人間より事業構築が上手くなる」と発言したことがニューヨーク・タイムズに報じられた録音記録で明らかになった。",
+        "background": "ワン氏は昨年ScaleAIがMetaに140億ドルで買収された際にMetaに加わった人物で、巨大AI研究所が社会経済を空洞化させる前に、人類史上最重要な出来事に参加する道を選んだと語っていた。",
+        "points": [
+          "ワン氏はAIが人間より優れたビジネス構築者になると断言し、AIによる労働者の置き換えと、政府による富の再分配の必要性に言及した",
+          "同氏はMeta旧来のAI開発を『お粗末な見世物』と酷評し、昨年のLlama 4を『出来の悪いモデル』と呼んだほか、効果的利他主義者を『ほぼ全てにおいて正しい』と評価した",
+          "発言が流出した後、ワン氏は『挑発的な仮想シナリオを探る議論の一環だった』『文脈から切り離されている』と釈明し、謝罪の声明をX（旧Twitter）に投稿した"
+        ],
+        "importance": "ザッカーバーグCEOが『誰もが起業できる経済』という楽観的なAI像を公に語る一方、社内トップが人間の労働の終焉や社会的リスクについて率直に語っていたことは、MetaのAI戦略の内実と公表されるビジョンとの乖離を浮き彫りにし、業界全体の透明性や倫理観への疑問を投げかけている。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published": "2026-12-29T13:57:14+00:00",
+      "rss_summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]",
+      "summary": {
+        "title_ja": "PlayStation、数ヶ月前からユーザーの個人データをAI学習に使用",
+        "overview": "ソニーはPlayStationアカウントから自動収集した個人情報をAIシステムの学習に利用しており、2026年9月29日から適用されていた方針変更をユーザーに通知したのは12月26日だった。",
+        "background": "更新されたプライバシーポリシーは地域ごとに異なっていた従来の規定を統合したグローバル版で、AIパワード機能の開発・強化・最適化のために個人情報を利用できる旨が追加・明確化された。",
+        "points": [
+          "収集対象には氏名、ユーザー名、パスワード、メールアドレス、住所、生年月日、請求情報などが含まれる",
+          "アーカイブ記録から、AI学習に関する条項は9月の時点で静かに追加されていたことが判明している",
+          "ソニーは現時点でユーザーが個人情報をAI学習データセットから除外（オプトアウト）する明確な方法を提供していない"
+        ],
+        "importance": "ユーザーの同意なく既に数ヶ月間データが利用されていた可能性があり、通知の遅さとオプトアウト手段の欠如は、プライバシー保護やデータ利用の透明性をめぐる懸念を強めるものである。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "published": "2026-12-29T13:00:00+00:00",
+      "rss_summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+      "summary": {
+        "title_ja": "Claudeのオフィス機能、職場の「AIスロップ化」を加速させる懸念",
+        "overview": "AIチャットボット「Claude」に、ドキュメント・スプレッドシート・スライド作成機能を備えたオフィススイートが追加され、The Vergeの記者が1週間使用してレビューした。",
+        "background": "Claudeのライブラリタブには従来のOffice風ツールが並び、チャットをそのままドキュメント化したり、ドキュメントをワンクリックでスライドに変換したりできる仕組みになっている。",
+        "points": [
+          "ドキュメントやスライドの作成をAIに任せられる一方、どこまでが自分のアイデアでどこからがAIの出力かが曖昧になりやすい",
+          "筆者が実際に会議準備資料やクリスマスの買い物リストをAIで作成した結果、誤操作で不要なスライドが自動生成されるなど、AIが「もっともらしいが中身の薄い」成果物を量産しやすい実態が浮き彫りに",
+          "AIは体裁の整った資料を簡単に作れてしまうため、本来必要な「何を伝えたいか」という批判的思考のプロセスを省略させてしまう危険がある"
+        ],
+        "importance": "チャットボットが企業向けソフトへと変貌しつつある中、特に経験の浅い社員ほどAIに頼った資料作成の弊害を受けやすく、職場全体の意思疎通や成果物の質が「スロップ化（質の低下）」する恐れがある。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "link": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "published": "2026-12-29T12:00:15+00:00",
+      "rss_summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "summary": {
+        "title_ja": "Ars Technica編集部が選ぶ、2026年ベストフィルムまとめ",
+        "overview": "Ars Technicaが2026年の映画作品の中から編集部おすすめの傑作群を紹介する特集記事で、コメディ、ドラマ、ロマコメ、伝記映画、ドキュメンタリー、超人ヒーロー大作、SF、ディストピア風刺、アニメファンタジー、歴史叙事詩、ホラーなど多彩なジャンルが取り上げられている。",
+        "background": "ソニー、ワーナー・ブラザース、ユニバーサル、Amazon MGM Studiosなど大手スタジオ作品も選出されたが、今年の特徴は独立系制作会社の存在感で、特にA24が4作品もランクインした点が目立つ。",
+        "points": [
+          "A24は14年の歴史を持つ会社で、2023年にはオスカー主要部門を席巻するなど批評的に高く評価されてきたが、今年初めにGoogleと7500万ドル規模の『研究パートナーシップ』契約を結び、DeepMindを使った映画制作用AIツール開発を進めることが明らかになり、ファンから反発を受けた。",
+          "紹介作品には、Boots Riley監督の消費主義批判コメディ『I Love Boosters』、ルーニー・テューンズの名作をもとにした実写合成映画『Coyote vs. Acme』、カナダのコメディデュオによる時間旅行作品『Nirvanna The Band The Show The Movie』、Hugh Jackman主演の羊探偵ミステリー『The Sheep Detectives』などが含まれる。",
+          "大手配信・制作大手に加え、独立系スタジオや小規模配給会社（Neon、Ketchup Entertainmentなど）が話題作を手がけたことも、今年の映画界の多様性を象徴している。"
+        ],
+        "importance": "A24のようなアートハウス系スタジオがAI技術を映画制作に取り入れ始めたことは、インディペンデント映画制作の将来や作家主義的価値観とテクノロジー導入の緊張関係を示す重要な動きであり、今後の映画産業の方向性に影響を与える可能性がある。"
+      }
     }
   ]
 }
