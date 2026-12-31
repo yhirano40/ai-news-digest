@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-31",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "2026-12-31T19:27:58+00:00",
+      "rss_summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "summary": {
+        "title_ja": "AIが生み出す数学、専門家も「奇妙」と驚く新手法",
+        "overview": "OpenAIのAIエージェントが今秋、数学とコンピュータサイエンスを融合した「テンソル幾何学」という新手法を編み出し、未解決の大問題「リーマン予想」を証明したとニューヨーク・タイムズが報じた。",
+        "background": "この手法はもともと半導体チップ内の論理回路に関する問題への取り組みから生まれ、代数の難問を経て最終的にリーマン予想に応用された。なお、Anthropicの研究者が3週間前に別のアプローチ（Claude使用）で証明を発表しており、同日にはスタンフォード大学の研究者によるAIを一切使わない証明も登場するなど、功績をめぐる論争が起きている。",
+        "points": [
+          "オックスフォード大学の数論学者ジェームズ・メイナード氏は、かつて懐疑的だったが、AIが本物の理論を構築し始めていると認め、その数学は自分には「全く奇妙」に見えると述べている",
+          "UCLAの著名数学者テレンス・タオ氏は今年1月時点で、最新AIモデルを『概念を理解せずに丸暗記した優秀な学生』に例えていたが、状況は急速に変化している",
+          "GoogleのGemini Notebookに携わる作家スティーブン・ジョンソン氏は、多くの新しいアイデアは既存概念の『リミックス』であり、それが有用であれば新しいアイデアと見なすべきだと指摘している"
+        ],
+        "importance": "AIが人間でも理解困難な数学的手法を独自に生み出し始めたことは、AIの創造性や科学的発見への貢献をめぐる議論を加速させる一方、物理学や生物学など現実世界での検証が必要な分野ではAIの進歩がより難しいことも示唆している。"
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "2026-12-31T18:30:00+00:00",
+      "rss_summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "summary": {
+        "title_ja": "AI墓場リスト：消えたAIプロジェクトとスタートアップたち",
+        "overview": "Character.aiの破産申請やMem、Rocket、Anything、Sitchの閉鎖など、2026年には多くのAIスタートアップが撤退や事業停止に追い込まれ、GoogleやOpenAIといった大手も一部のAI事業を縮小・撤回している。",
+        "background": "S&P Global Market Intelligenceの2025年の報告によると、企業の42%がAI施策の大半を本番導入前に断念しており、資金不足や技術的課題、競争激化、需要不足などが理由として挙げられている。",
+        "points": [
+          "ノートアプリMem（OpenAI Startup Fund出資、累計29億円調達）が2027年1月に閉鎖、vibeコーディングのRocketやAnythingもアプリビルダー事業を終了",
+          "GoogleはミニアプリビルダーOpalを終了しGeminiのSkills機能に統合、OpenAIはChatGPT Atlas・Operator・DALL-E GPT・Soraなど複数のスタンドアロン製品を廃止しChatGPT本体に統合",
+          "AIデートアプリSitchは3,500万ユーザー超・900万ドル調達も年内で閉鎖するなど、ニッチ領域のAIサービスも採算確保に苦戦"
+        ],
+        "importance": "大手からスタートアップまでAI事業の試行錯誤が相次いでいることは、AIブームの裏で実用化・収益化のハードルが依然高いことを示しており、今後の業界の投資判断や製品戦略に影響を与える教訓となる。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "published": "2026-12-31T12:00:00+00:00",
+      "rss_summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]",
+      "summary": {
+        "title_ja": "AIデータセンターが米国の電力網を支配する2026年",
+        "overview": "生成AIブームによるデータセンター建設ラッシュが米国のエネルギーインフラを変貌させ、テック企業自身が電力会社のような存在になりつつある。象徴例として、ルイジアナ州のMetaのデータセンターはニューオーリンズ市の電力消費量の4倍を要する500億ドル規模の計画に膨らみ、電力会社Entergyは10基のガス発電所建設を計画している。",
+        "background": "Meta、Google、Amazon、Microsoftなどは気候変動対策として再生可能エネルギーの大口購入者になっていたが、AI向けデータセンターの急増により電力需要が爆発的に増加し、既存の気候目標と両立できなくなってきている。",
+        "points": [
+          "Googleは閉鎖済み原発の再稼働や、Constellation Energyと組んだ6カ所11基の原子炉改修を進め、5年間で計890メガワットの追加原子力容量を目指す。",
+          "Googleはデータセンター向けエネルギーインフラ開発会社Intersectを買収し、自ら発電所を所有・運営する「シャドーグリッド」戦略に転換、電力網を介さず直接施設に電力を供給する『ビハインド・ザ・メーター』方式を拡大している。",
+          "データセンター業界団体は『自前で建設・調達する』電力確保を標準化し、ガス発電新設計画は130件（11月時点）と4月比76％増加、全米の住宅需要を上回る発電容量に相当する。"
+        ],
+        "importance": "テック企業が発電・送電インフラにまで進出することで、電気料金高騰や化石燃料依存の深化、地域コミュニティへの影響など、AI産業の拡大が社会・環境に与える副作用が今後さらに拡大する可能性がある。"
+      }
+    }
+  ]
+}
