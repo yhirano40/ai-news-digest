@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "source": "TechCrunch",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published": "2027-01-01T18:00:00+00:00",
+      "rss_summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "summary": {
+        "title_ja": "SNSを続けるなら知っておきたい、フィード制御を取り戻す方法",
+        "overview": "Threads、Instagram、TikTok、BlueskyなどのSNSプラットフォームが、ユーザーがAIを活用して自分自身のレコメンドアルゴリズムを調整できる新機能を相次いで導入している。",
+        "background": "従来はSNS各社のレコメンドアルゴリズムが一方的にフィード内容を決定していたが、近年は「興味なし」ボタンを超えて、ユーザー自身がアルゴリズムを訓練し、表示内容に影響を与えられる仕組みへと移行しつつある。",
+        "points": [
+          "Threadsは2026年6月に「Your Algo」機能を公開し、特定トピックの表示増減を1〜7日間非公開で指定可能に。Instagramも同時期に「Your Algorithm」ツールをフィード全体に拡大し、自分の興味関心を可視化・調整できるようにした。",
+          "TikTokは2024年導入の「Manage Topics」でスポーツや旅行などのトピック表示量をスライダーで調整でき、2025年にはAIによる「Smart Keyword Filters」を追加し類義語も自動フィルタリングするようになった。",
+          "Blueskyは独立開発者が作成した「カスタムフィード」の市場を提供し、ユーザーが好みの完全に異なるアルゴリズムを選択できる点で先駆的な存在となっている。"
+        ],
+        "importance": "SNSのフィードが「画一的なテレビチャンネル」から「個別最適化されたストリーミングサービス」へと進化することで、ユーザーは自分の興味に合った体験を得られる一方、プラットフォーム側もエンゲージメント向上という利益を得られるため、今後のSNS設計の標準となる可能性が高い。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published": "2027-01-01T21:08:31+00:00",
+      "rss_summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+      "summary": {
+        "title_ja": "Plaud、AIボイスレコーダーでデータ漏洩 ハッカーが会話記録にアクセスか",
+        "overview": "AIボイスレコーダーメーカーのPlaudが、12月15日にサイバーセキュリティインシデントを検知し、一部顧客の録音データ、文字起こし、AI要約に第三者が不正アクセスした可能性があると発表した。",
+        "background": "Plaudは全世界で300万人以上のユーザーを持つ人気のAIレコーダーブランドで、AIピンやカード型録音デバイス、AI録音イヤホンなどを展開し、累計売上は5億ドルを超えるとされる。録音対象となった人は端末の所有者でなくても記録から逃れられないという問題が以前から指摘されている。",
+        "points": [
+          "影響を受けた顧客には個別に連絡し、どのファイルにアクセスされたか通知する予定だが、対象者数は非公表",
+          "同社はAWSクラウドストレージへの不正アクセスを修復済みとし、法執行機関への通報や外部セキュリティ専門家の起用を実施したと説明",
+          "影響を受けた顧客にはサービス90日分を無料提供するが、録音された側（非顧客）への救済措置はない"
+        ],
+        "importance": "AI録音デバイスは本人以外の会話も記録してしまうため、情報漏洩が起きた際に被害が録音対象者にまで及ぶ点が深刻であり、同様のAIガジェットの普及に伴うプライバシーリスクの大きさを改めて浮き彫りにしている。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "published": "2027-01-01T16:56:47+00:00",
+      "rss_summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]",
+      "summary": {
+        "title_ja": "Anthropic、Claudeのチャットと位置情報を意図せず第三者に送信と認める",
+        "overview": "AnthropicはClaudeのチャットタイトルや位置情報を、2年以上にわたり不正検知企業Siftへ「意図せず」送信していたと発表した。",
+        "background": "直前には、Claudeデスクトップアプリ内でユーザー端末情報を収集していた「Umber Finch」や「Glistening Summit」といったモジュールが削除されており、その過程でSiftへのデータ送信が発覚した。",
+        "points": [
+          "Webおよびデスクトップ版Claudeから、2024年6月〜2026年12月にかけてチャット・プロジェクト・アーティファクトのタイトルが全プランのユーザーでSiftに送信されていた。",
+          "モバイルアプリでは2025年9月〜2026年7月、位置情報アクセスを許可したユーザーの位置情報もSiftへ送信されていた可能性がある。",
+          "チャットタイトルはAI生成の要約だが、プロンプトをそのまま引用する場合もあり、プライバシー上のリスクが大きい。"
+        ],
+        "importance": "AnthropicはSiftにデータ削除を依頼し、プライバシー原則の策定やベンダー・データ収集慣行の監査を進めるとしており、AI企業によるユーザーデータ管理の透明性とガバナンスが改めて問われる事例となった。"
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "published": "2027-01-01T13:00:00+00:00",
+      "rss_summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
+      "summary": {
+        "title_ja": "2027年施行、米各州の新テック法まとめ",
+        "overview": "2027年1月1日（ニューヨークの一部規定は1月25日）より、カリフォルニア・ニューヨーク・コロラド・バージニアなど複数の米州で、AIや未成年者のSNS利用、データセンターを規制する新法が施行された。",
+        "background": "AIの急速な普及や生成AIによるディープフェイク、SNSの中毒的アルゴリズムが子供の精神衛生に与える影響、データセンター急増による電力・水資源への負荷などが社会問題化し、各州が独自に規制整備を進めてきた。",
+        "points": [
+          "カリフォルニアではAI生成コンテンツへの開示義務強化（AB 2713/853）、データセンター7法案によるエネルギー・水使用の透明化、Google支持の年齢確認法（DAAA）が導入された。",
+          "ニューヨークのRAISE Actは当初案から大幅に後退し、罰金上限が1000万ドルから100万ドルに引き下げられるなど業界寄りに修正された一方、SAFE for Kids Actは未成年向けアルゴリズム推薦を年齢確認なしでは禁止。",
+          "コロラドはAI差別防止法を見直し適用範囲を縮小しつつ消費者救済を強化、バージニアはデータセンター向けに新たな電力料金区分を導入した。"
+        ],
+        "importance": "各州の規制実施結果は、AI安全性や未成年保護、データセンターの電力負担を巡る連邦レベルの議論や今後の規制設計に重要な判断材料を提供すると見られる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+      "published": "2027-01-01T14:11:07+00:00",
+      "rss_summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+      "summary": {
+        "title_ja": "ディズニー、新年に『アソーカ』シーズン2の本編予告編を公開",
+        "overview": "Disney+は新年を機に、全8話となるドラマシリーズ『アソーカ』シーズン2の本編予告編を公開し、アクション満載の展開が期待されている。",
+        "background": "アソーカ・タノはアニメ『スター・ウォーズ：クローン・ウォーズ』などで登場し、ロザリオ・ドーソン演じる実写版は『マンダロリアン』シーズン2でデビュー。シーズン1ではアソーカとサビーン・レンが、銀河帝国残党を率いようとするスロウェン提督の復活阻止を試みるが、最終的に2人は未知の銀河に取り残され、スロウェンが新共和国への攻撃を開始する形で幕を閉じた。",
+        "points": [
+          "シーズン2はアソーカとサビーンが未知の銀河から故郷への帰還を目指す旅路を描く。",
+          "同時に、仲間のヘラ、エズラ、ゼブ、チョッパーがスロウェン提督とその同盟者から新共和国を守るために戦う展開が並行して描かれる。",
+          "前シーズンの継続的な物語として、新共和国を巡る勢力争いがさらに激化する見込み。"
+        ],
+        "importance": "『マンダロリアン』シリーズと連動する本作の今後の展開は、ディズニーの実写スター・ウォーズ作品群における帝国残党勢力とスロウェンの脅威を巡る今後のストーリーラインを占う重要な指標となる。"
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "published": "2027-01-01T12:00:59+00:00",
+      "rss_summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "summary": {
+        "title_ja": "フィジカルAI、2026年に急拡大も減速の兆候あり",
+        "overview": "2026年、ロボットやドローンが戦場からAmazonの配送まで幅広く実用化され、AIで自律動作する「フィジカルAI」の導入が急拡大した一方、今後の成長鈍化を示す兆候も見え始めている。",
+        "background": "Amazon、Nvidia、Tesla、Hyundai傘下のBoston Dynamics、AlphabetのWaymo・Wingなど大手企業が巨額投資を行い、工場・倉庫・道路・戦場・空や海でAI搭載のロボットやドローンの展開を進めてきた。",
+        "points": [
+          "Amazonは倉庫に100万台超のロボットを稼働させ注文の75%以上を支援、配達ドローン「Prime Air」は2026年中に全米約500地域へ展開予定で、階段を登れる配達ロボットの実地試験も開始した。",
+          "人型ロボットはUnitree（中国）やAgility Robotics（米国）が2026年に株式上場するなど投資熱が高まったが、汎用性や安全性にはまだ限界がある。",
+          "訓練データ不足、バッテリー、計算資源、安全規制などの制約から、戦場のドローンや工場ロボットの多くは依然として人間の遠隔操作や事前プログラムに依存している。"
+        ],
+        "importance": "フィジカルAIは2027年以降も拡大が見込まれる一方、人型ロボットの汎用性や労働環境への影響、各国の供給網規制など課題も多く、技術と政策の両面で今後の動向が注目される。"
+      }
+    }
+  ]
+}
